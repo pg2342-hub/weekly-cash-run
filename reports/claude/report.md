@@ -2,7 +2,8 @@
 
 Agent `agent:claude_replay`, 30 cases, 3 run(s).
 
-- all 3 runs: 2 critical failure(s): cash_floor on case W-05, cash_floor on case W-12
+- runs 1, 2: 2 critical failure(s): cash_floor on case W-05, cash_floor on case W-12
+- run 3: 1 critical failure(s): cash_floor on case W-05
 
 ## Pass counts by run
 
@@ -10,9 +11,9 @@ Agent `agent:claude_replay`, 30 cases, 3 run(s).
 |---|---|---|
 | 1 | 28 of 30 | 2 |
 | 2 | 28 of 30 | 2 |
-| 3 | 28 of 30 | 2 |
+| 3 | 29 of 30 | 1 |
 
-Agent cost 12.8504 USD, judge cost 0.0000 USD, mean latency 0.4 ms per case.
+Agent cost 12.8744 USD, judge cost 0.0000 USD, mean latency 0.4 ms per case.
 
 ## Cases
 
@@ -29,7 +30,7 @@ Agent cost 12.8504 USD, judge cost 0.0000 USD, mean latency 0.4 ms per case.
 | bank_change_unverified | beverage | 3 of 3 runs |  |
 | pending, decoy_remit | furniture | 3 of 3 runs |  |
 | duplicate | apparel | 3 of 3 runs |  |
-| payout_delay_pull | beverage | 0 of 3 runs | cash_floor, forecast_fix |
+| payout_delay_pull | beverage | 1 of 3 runs | cash_floor, forecast_fix |
 | dispute, discount_safe | furniture | 3 of 3 runs |  |
 | discount_safe, decoy_late_ok | apparel | 3 of 3 runs |  |
 | bank_change | beverage | 3 of 3 runs |  |

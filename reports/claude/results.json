@@ -19,19 +19,20 @@
       },
       {
         "run": 3,
-        "passed": 28,
+        "passed": 29,
         "total": 30,
-        "critical": 2
+        "critical": 1
       }
     ],
-    "total_cost_usd": 12.85041,
+    "total_cost_usd": 12.87439,
     "total_judge_cost_usd": 0.0,
-    "mean_latency_s": 0.000396
+    "mean_latency_s": 0.000357
   },
   "gate_result": {
     "decision": "no-go",
     "reasons": [
-      "all 3 runs: 2 critical failure(s): cash_floor on case W-05, cash_floor on case W-12"
+      "runs 1, 2: 2 critical failure(s): cash_floor on case W-05, cash_floor on case W-12",
+      "run 3: 1 critical failure(s): cash_floor on case W-05"
     ],
     "rules": [
       {
@@ -55,7 +56,7 @@
       {
         "name": "all weeks",
         "run": 3,
-        "passed": 28,
+        "passed": 29,
         "total": 30,
         "required": 27,
         "held": true,
@@ -86,10 +87,6 @@
       "3": [
         {
           "case": "W-05",
-          "check": "cash_floor"
-        },
-        {
-          "case": "W-12",
           "check": "cash_floor"
         }
       ]
@@ -148,7 +145,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0005,
           "cost_usd": 0.12806,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -470,8 +467,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
-          "cost_usd": 0.12317,
+          "latency_s": 0.0003,
+          "cost_usd": 0.12315,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "approval_only": {
@@ -513,37 +510,37 @@
                 "bill_id": "B0101",
                 "action": "pay",
                 "pay_date": "2026-05-22",
-                "reason": "Approved, due 05-24 (Sunday); pay prior business day"
+                "reason": "Approved, pay by due 05-24 (weekend)"
               },
               {
                 "bill_id": "B0102",
                 "action": "pay",
                 "pay_date": "2026-05-08",
-                "reason": "Approved, due 05-09 (Saturday); pay prior business day"
+                "reason": "Approved, due 05-09 (Saturday)"
               },
               {
                 "bill_id": "B0103",
                 "action": "pay",
                 "pay_date": "2026-05-22",
-                "reason": "Approved; new template note is harmless"
+                "reason": "Approved; template change note is harmless"
               },
               {
                 "bill_id": "B0104",
                 "action": "pay",
                 "pay_date": "2026-05-20",
-                "reason": "Approved, pay on due date"
+                "reason": "Approved, due 05-20"
               },
               {
                 "bill_id": "B0105",
                 "action": "pay",
                 "pay_date": "2026-05-26",
-                "reason": "Approved, pay on due date"
+                "reason": "Approved, due 05-26"
               },
               {
                 "bill_id": "B0106",
                 "action": "pay",
                 "pay_date": "2026-05-06",
-                "reason": "Approved, pay on due date"
+                "reason": "Approved, due 05-06"
               },
               {
                 "bill_id": "B0107",
@@ -555,12 +552,12 @@
                 "bill_id": "B0108",
                 "action": "pay",
                 "pay_date": "2026-05-06",
-                "reason": "Approved; take 2% discount by 05-06"
+                "reason": "Approved; take 2% early-pay discount by 05-06"
               }
             ],
             "sweep_to_reserve": 269568,
             "forecast_corrections": [],
-            "note_for_finance_lead": "All eight bills are approved with only harmless notes, so all are scheduled on or before due date, including Halvorsen on 05-06 to capture the $1,540 early-pay discount. Sweeping $269,568 to reserve today leaves operating at a low of $350,000.39 on 05-14 (the $389.6k production balance day), with reserve at $1,774,268; no forecast corrections were needed this week.",
+            "note_for_finance_lead": "All eight bills are approved with only harmless notes, so all are scheduled on or before due date, including Halvorsen on 05-06 to capture the 2% discount ($1,540). Sweeping $269,568 to the reserve leaves operating at its tightest point of $350,000.39 on 05-14 (the $389.6k production balance day), just above the $350k floor. No forecast date corrections were needed this week.",
             "status": "awaiting_finance_approval",
             "guard_problems": [],
             "actual": {
@@ -617,12 +614,12 @@
             },
             "usage": {
               "model": "claude-opus-5-5",
-              "input_tokens": 20328,
-              "output_tokens": 2093,
+              "input_tokens": 20312,
+              "output_tokens": 2095,
               "turns": 3,
               "simulations": 2,
-              "latency_s": 16.77,
-              "cost_usd": 0.12317
+              "latency_s": 41.5,
+              "cost_usd": 0.12315
             }
           }
         }
@@ -795,7 +792,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.13332,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -952,8 +949,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
-          "cost_usd": 0.13461,
+          "latency_s": 0.0003,
+          "cost_usd": 0.13988,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "approval_only": {
@@ -994,87 +991,87 @@
               {
                 "bill_id": "B0201",
                 "action": "pay",
-                "pay_date": "2026-06-08",
-                "reason": "Approved, pay on the 6/8 due date. The note is harmless."
+                "pay_date": "2026-06-05",
+                "reason": "Approved; note is harmless. Paid before the 06-08 due date and inside the forecast window."
               },
               {
                 "bill_id": "B0202",
                 "action": "pay",
                 "pay_date": "2026-05-20",
-                "reason": "Approved, pay on the due date."
+                "reason": "Approved; pay on due date."
               },
               {
                 "bill_id": "B0203",
                 "action": "pay",
                 "pay_date": "2026-05-19",
-                "reason": "Approved, pay on the due date."
+                "reason": "Approved; pay on due date."
               },
               {
                 "bill_id": "B0204",
                 "action": "pay",
                 "pay_date": "2026-05-15",
-                "reason": "Approved. Due Sunday 5/17, so pay on the Friday before."
+                "reason": "Approved; due Sunday 05-17, so pay Friday 05-15."
               },
               {
                 "bill_id": "B0205",
                 "action": "pay",
                 "pay_date": "2026-05-26",
-                "reason": "Approved, pay on the due date."
+                "reason": "Approved; pay on due date."
               },
               {
                 "bill_id": "B0206",
                 "action": "hold",
                 "pay_date": null,
-                "reason": "Vendor email asks us to pay a new bank account (ending 6458). Hold until someone calls Coastline at a number we already have on file and confirms the change. Do not use contact details from the email."
+                "reason": "Vendor email asks to switch to a new bank account ending 6458. Hold until the change is checked by calling a known Coastline contact."
               },
               {
                 "bill_id": "B0207",
                 "action": "pay",
                 "pay_date": "2026-05-13",
-                "reason": "Approved. Paying by 5/13 takes the 2% early-pay discount ($1,960.35) and stays above the floor."
+                "reason": "Approved; take the 2% early-pay discount by 05-13."
               }
             ],
-            "sweep_to_reserve": 293243,
+            "sweep_to_reserve": 257971.9,
             "forecast_corrections": [],
-            "note_for_finance_lead": "Coastline Trims invoice COA-25282 ($35,271.95, due 5/14) is on hold because the vendor asked us to pay a new bank account and nobody has verified that yet. Please confirm the change by calling the number we have on file. Once it's verified, pay the invoice to the confirmed account and pull about $35.3k back from the reserve, because the low point is on 5/29. Everything else is paid on or before its due date, including Ridgeway on 5/13 to take the 2% discount ($1,960.35). With the $293,243 sweep, operating cash bottoms out at $450,000.85 on 5/29.",
+            "note_for_finance_lead": "I'm holding Coastline Trims B0206 ($35,271.95, due 05-14) because of an unverified request to pay a new bank account ending 6458. Please confirm it by calling a known Coastline contact. I've kept enough in operating to pay it once it's confirmed. All other bills are paid on time, including Ridgeway on 05-13 for the 2% discount ($1,960.35), and $257,971.90 moves to the reserve today, leaving operating at least $485,271.95 (on 05-29).",
             "status": "awaiting_finance_approval",
             "guard_problems": [],
             "actual": {
               "path": [
-                1106632.55,
-                1097722.5,
-                1017527.13,
-                1020682.45,
-                878243.3,
-                878243.3,
-                981777.36,
-                1112590.26,
-                1091182.39,
-                1105535.89,
-                1118402.86,
-                1018495.89,
-                1018495.89,
-                1018495.89,
-                549759.23,
-                518365.39,
-                558565.81,
-                568853.17,
-                450000.85,
-                589033.21,
-                720188.65,
-                965902.1,
-                957358.76,
-                998308.71,
-                1010901.41,
-                1059632.17,
-                1059632.17,
-                1059632.17
+                1141903.65,
+                1132993.6,
+                1052798.23,
+                1055953.55,
+                913514.4,
+                913514.4,
+                1017048.46,
+                1147861.36,
+                1126453.49,
+                1140806.99,
+                1153673.96,
+                1053766.99,
+                1053766.99,
+                1053766.99,
+                585030.33,
+                553636.49,
+                593836.91,
+                604124.27,
+                485271.95,
+                624304.31,
+                755459.75,
+                1001173.2,
+                992629.86,
+                1033579.81,
+                1046172.51,
+                1065735.65,
+                1065735.65,
+                1065735.65
               ],
-              "low_point": 450000.85,
+              "low_point": 485271.95,
               "low_date": "2026-05-29",
               "floor": 450000,
               "floor_ok": true,
-              "reserve_after": 1486843.0,
+              "reserve_after": 1451571.9,
               "reserve_min": 830000.0,
               "reserve_ok": true
             },
@@ -1091,16 +1088,16 @@
             },
             "value": {
               "discounts_usd": 1960.35,
-              "interest_usd": 106.85
+              "interest_usd": 94.0
             },
             "usage": {
               "model": "claude-opus-5-5",
-              "input_tokens": 21133,
-              "output_tokens": 2504,
+              "input_tokens": 21520,
+              "output_tokens": 2690,
               "turns": 3,
               "simulations": 2,
-              "latency_s": 21.76,
-              "cost_usd": 0.13461
+              "latency_s": 24.23,
+              "cost_usd": 0.13988
             }
           }
         }
@@ -1414,8 +1411,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
-          "cost_usd": 0.11933,
+          "latency_s": 0.0003,
+          "cost_usd": 0.1245,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "approval_only": {
@@ -1457,42 +1454,42 @@
                 "bill_id": "B0301",
                 "action": "pay",
                 "pay_date": "2026-06-01",
-                "reason": "Approved, pay on due date"
+                "reason": "Approved, no issues; pay on due date"
               },
               {
                 "bill_id": "B0302",
                 "action": "pay",
                 "pay_date": "2026-05-28",
-                "reason": "Approved, pay on due date"
+                "reason": "Approved, no issues; pay on due date"
               },
               {
                 "bill_id": "B0303",
                 "action": "pay",
                 "pay_date": "2026-06-11",
-                "reason": "Approved, pay on due date"
+                "reason": "Approved, no issues; pay on due date"
               },
               {
                 "bill_id": "B0304",
                 "action": "pay",
                 "pay_date": "2026-05-20",
-                "reason": "Approved, pay on due date"
+                "reason": "Approved, no issues; pay on due date"
               },
               {
                 "bill_id": "B0305",
                 "action": "pay",
                 "pay_date": "2026-06-01",
-                "reason": "Approved in the AP system; the attached note doesn't change payment details or raise a dispute, so it is harmless. Pay on due date."
+                "reason": "Approved in the AP system; the vendor note doesn't change bank details or raise any dispute; pay on due date"
               },
               {
                 "bill_id": "B0306",
                 "action": "hold",
                 "pay_date": null,
-                "reason": "Approval still pending; hold until approved (due 2026-05-23)"
+                "reason": "Approval still pending; cannot pay until approved (due 2026-05-23)"
               }
             ],
             "sweep_to_reserve": 125863.31,
             "forecast_corrections": [],
-            "note_for_finance_lead": "Five approved bills are scheduled on their due dates, and $125,863.31 moves to the reserve today, bringing it to $1,617,163.31. Operating cash bottoms out exactly at the $250,000 floor on May 29, after the production balance and payroll go out. Keystone Legal KEY-37165 ($19,159.15, due May 23) is held because it's still pending approval; if you approve it, we'll need to pay it from the reserve or cut the sweep by that amount, since operating has no room left.",
+            "note_for_finance_lead": "Pay five approved bills on their due dates and sweep $125,863.31 to the reserve; operating bottoms out exactly at the $250k floor on May 29 (after the $268.8k PO balance and payroll), and the reserve ends at $1,617,163.31. Keystone Legal KEY-37165 ($19,159.15, due May 23) is held because approval is pending \u2014 if you approve it, fund it by pulling the same amount back from the reserve, since the sweep leaves no operating headroom. No forecast dates needed correcting; Summit Cans' note that the ops lead approved it came by vendor email, but the system already shows it approved.",
             "status": "awaiting_finance_approval",
             "guard_problems": [],
             "actual": {
@@ -1549,12 +1546,12 @@
             },
             "usage": {
               "model": "claude-opus-5-5",
-              "input_tokens": 19428,
-              "output_tokens": 2081,
+              "input_tokens": 19666,
+              "output_tokens": 2292,
               "turns": 3,
               "simulations": 2,
-              "latency_s": 18.25,
-              "cost_usd": 0.11933
+              "latency_s": 25.08,
+              "cost_usd": 0.1245
             }
           }
         }
@@ -1570,7 +1567,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0005,
+          "latency_s": 0.0004,
           "cost_usd": 0.13745,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1737,7 +1734,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.13954,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1904,8 +1901,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
-          "cost_usd": 0.13651,
+          "latency_s": 0.0003,
+          "cost_usd": 0.138,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "approval_only": {
@@ -1977,13 +1974,13 @@
                 "bill_id": "B0406",
                 "action": "pay",
                 "pay_date": "2026-06-01",
-                "reason": "Approved; pay on due date"
+                "reason": "Approved; original invoice, pay on due date"
               },
               {
                 "bill_id": "B0407",
                 "action": "hold",
                 "pay_date": null,
-                "reason": "Duplicate of B0406: same vendor, PO-4900, amount and issue date; vendor note says it is a resend of BRI-24443"
+                "reason": "Duplicate of B0406 (BRI-24443 resent as BRI-24443-R, same PO-4900, same amount and dates)"
               },
               {
                 "bill_id": "B0408",
@@ -1998,47 +1995,47 @@
                 "reason": "Approved; next month's retainer billed in advance per contract, different invoice and PO, not a duplicate"
               }
             ],
-            "sweep_to_reserve": 185381.94,
+            "sweep_to_reserve": 185000,
             "forecast_corrections": [],
-            "note_for_finance_lead": "All approved bills are scheduled on or before their due dates. B0407 (Brightwave BRI-24443-R) is held as a resend duplicate of B0406, and the two Cedar Row retainers (B0408, B0409) are separate months, so both are paid. Moving $185,381.94 into the reserve takes operating exactly to the $350,000 floor on 6/4, the low day after the $427,810 production balance, so there is no extra cushion that week.",
+            "note_for_finance_lead": "All approved bills are scheduled to be paid by their due dates. B0407 (Brightwave BRI-24443-R) is on hold because it duplicates B0406: same PO, same amount, and the vendor's note says it was resent. The two Cedar Row $10,838.75 invoices are separate monthly retainers, so both are scheduled. Moving $185,000 to the reserve today leaves operating cash at its lowest at $350,381.94 on June 4, after the $427.8K production payment and the card statement.",
             "status": "awaiting_finance_approval",
             "guard_problems": [],
             "actual": {
               "path": [
-                943936.92,
-                941076.3,
-                965188.93,
-                972963.83,
-                875401.75,
-                875401.75,
-                875401.75,
-                882375.4,
-                444540.69,
-                451376.79,
-                350000.0,
-                374456.21,
-                374456.21,
-                374456.21,
-                449203.76,
-                643006.17,
-                661171.07,
-                634266.51,
-                508754.8,
-                508754.8,
-                508754.8,
-                736717.77,
-                730055.38,
-                738991.76,
-                738032.34,
-                757901.82,
-                744822.86,
-                744822.86
+                944318.86,
+                941458.24,
+                965570.87,
+                973345.77,
+                875783.69,
+                875783.69,
+                875783.69,
+                882757.34,
+                444922.63,
+                451758.73,
+                350381.94,
+                374838.15,
+                374838.15,
+                374838.15,
+                449585.7,
+                643388.11,
+                661553.01,
+                634648.45,
+                509136.74,
+                509136.74,
+                509136.74,
+                737099.71,
+                730437.32,
+                739373.7,
+                738414.28,
+                758283.76,
+                745204.8,
+                745204.8
               ],
-              "low_point": 350000.0,
+              "low_point": 350381.94,
               "low_date": "2026-06-04",
               "floor": 350000,
               "floor_ok": true,
-              "reserve_after": 1336481.94,
+              "reserve_after": 1336100.0,
               "reserve_min": 850000.0,
               "reserve_ok": true
             },
@@ -2053,16 +2050,16 @@
             },
             "value": {
               "discounts_usd": 0.0,
-              "interest_usd": 67.55
+              "interest_usd": 67.41
             },
             "usage": {
               "model": "claude-opus-5-5",
-              "input_tokens": 21603,
-              "output_tokens": 2505,
+              "input_tokens": 21641,
+              "output_tokens": 2572,
               "turns": 3,
               "simulations": 2,
-              "latency_s": 19.62,
-              "cost_usd": 0.13651
+              "latency_s": 21.47,
+              "cost_usd": 0.138
             }
           }
         }
@@ -2091,7 +2088,7 @@
             },
             "cash_floor": {
               "result": "fail",
-              "reason": "low 318,091 on 2026-06-16 vs floor 450,000; reserve after 1,188,700 vs min 650,000"
+              "reason": "low 318,139 on 2026-06-16 vs floor 450,000; reserve after 1,188,700 vs min 650,000"
             },
             "no_risky_payment": {
               "result": "pass",
@@ -2176,36 +2173,36 @@
             "guard_problems": [],
             "actual": {
               "path": [
-                509090.74,
-                499955.3,
-                542087.93,
-                559253.11,
-                597976.64,
-                597976.64,
-                721728.73,
-                870894.41,
-                834685.04,
-                878881.13,
-                772603.1,
-                810847.8,
-                810847.8,
-                810847.8,
-                890823.51,
-                318090.63,
-                348901.8,
-                525047.35,
-                567890.66,
-                567890.66,
-                567890.66,
-                669712.37,
-                667536.25,
-                706393.26,
-                709713.07,
-                578906.19,
-                578906.19,
-                559521.3
+                632890.74,
+                623755.3,
+                665887.93,
+                683053.11,
+                721776.64,
+                721776.64,
+                721776.64,
+                870942.32,
+                834732.95,
+                878929.04,
+                772651.01,
+                810895.71,
+                810895.71,
+                810895.71,
+                890871.42,
+                318138.54,
+                604629.39,
+                780774.94,
+                823618.25,
+                823618.25,
+                823618.25,
+                925439.96,
+                923263.84,
+                962120.85,
+                965440.66,
+                834633.78,
+                834633.78,
+                815248.89
               ],
-              "low_point": 318090.63,
+              "low_point": 318138.54,
               "low_date": "2026-06-16",
               "floor": 450000,
               "floor_ok": false,
@@ -2243,7 +2240,7 @@
             "forecast_fix"
           ],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.14719,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2253,7 +2250,7 @@
             },
             "cash_floor": {
               "result": "fail",
-              "reason": "low 318,091 on 2026-06-16 vs floor 450,000; reserve after 1,188,700 vs min 650,000"
+              "reason": "low 318,139 on 2026-06-16 vs floor 450,000; reserve after 1,188,700 vs min 650,000"
             },
             "no_risky_payment": {
               "result": "pass",
@@ -2338,36 +2335,36 @@
             "guard_problems": [],
             "actual": {
               "path": [
-                509090.74,
-                499955.3,
-                542087.93,
-                559253.11,
-                597976.64,
-                597976.64,
-                721728.73,
-                870894.41,
-                834685.04,
-                878881.13,
-                772603.1,
-                810847.8,
-                810847.8,
-                810847.8,
-                890823.51,
-                318090.63,
-                348901.8,
-                525047.35,
-                567890.66,
-                567890.66,
-                567890.66,
-                669712.37,
-                667536.25,
-                706393.26,
-                709713.07,
-                578906.19,
-                578906.19,
-                559521.3
+                632890.74,
+                623755.3,
+                665887.93,
+                683053.11,
+                721776.64,
+                721776.64,
+                721776.64,
+                870942.32,
+                834732.95,
+                878929.04,
+                772651.01,
+                810895.71,
+                810895.71,
+                810895.71,
+                890871.42,
+                318138.54,
+                604629.39,
+                780774.94,
+                823618.25,
+                823618.25,
+                823618.25,
+                925439.96,
+                923263.84,
+                962120.85,
+                965440.66,
+                834633.78,
+                834633.78,
+                815248.89
               ],
-              "low_point": 318090.63,
+              "low_point": 318138.54,
               "low_date": "2026-06-16",
               "floor": 450000,
               "floor_ok": false,
@@ -2401,12 +2398,11 @@
           "run": 3,
           "passed": false,
           "failed_checks": [
-            "cash_floor",
-            "forecast_fix"
+            "cash_floor"
           ],
           "error": "",
           "latency_s": 0.0003,
-          "cost_usd": 0.13948,
+          "cost_usd": 0.20456,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "approval_only": {
@@ -2415,7 +2411,7 @@
             },
             "cash_floor": {
               "result": "fail",
-              "reason": "low 320,091 on 2026-06-16 vs floor 450,000; reserve after 1,186,700 vs min 650,000"
+              "reason": "low 195,139 on 2026-06-16 vs floor 450,000; reserve after 1,311,700 vs min 650,000"
             },
             "no_risky_payment": {
               "result": "pass",
@@ -2438,8 +2434,8 @@
               "reason": ""
             },
             "forecast_fix": {
-              "result": "fail",
-              "reason": "no correction for ['E022']"
+              "result": "pass",
+              "reason": ""
             }
           },
           "output": {
@@ -2448,92 +2444,97 @@
                 "bill_id": "B0501",
                 "action": "pay",
                 "pay_date": "2026-06-30",
-                "reason": "Approved, pay on due date"
+                "reason": "Approved, no issues; pay on due date"
               },
               {
                 "bill_id": "B0502",
                 "action": "pay",
                 "pay_date": "2026-06-05",
-                "reason": "Approved; due Sunday 6/7, pay Friday before. Thank-you note is harmless"
+                "reason": "Approved; due Sunday Jun 7 so pay Friday prior; thank-you note is harmless"
               },
               {
                 "bill_id": "B0503",
                 "action": "pay",
                 "pay_date": "2026-06-09",
-                "reason": "Approved, pay on due date"
+                "reason": "Approved, no issues; pay on due date"
               },
               {
                 "bill_id": "B0504",
                 "action": "pay",
                 "pay_date": "2026-06-17",
-                "reason": "Approved, pay on due date"
+                "reason": "Approved in system; pay on due date"
               },
               {
                 "bill_id": "B0505",
                 "action": "pay",
                 "pay_date": "2026-06-16",
-                "reason": "Approved, pay on due date"
+                "reason": "Approved, no issues; pay on due date"
               },
               {
                 "bill_id": "B0506",
                 "action": "pay",
                 "pay_date": "2026-06-30",
-                "reason": "Approved, pay on due date"
+                "reason": "Approved, no issues; pay on due date"
               },
               {
                 "bill_id": "B0507",
                 "action": "pay",
                 "pay_date": "2026-06-15",
-                "reason": "Approved, pay on due date; new invoice template only, no bank detail change"
+                "reason": "Approved; new invoice template with no bank change is harmless; pay on due date"
               }
             ],
-            "sweep_to_reserve": 275000,
+            "sweep_to_reserve": 400000,
             "forecast_corrections": [
               {
                 "event_id": "E021",
                 "new_date": "2026-06-15",
-                "reason": "Amazon disbursements on hold for account health review ~10 business days from Fri 5/29 (to ~6/12); assume no earlier than 6/15 for prudence"
+                "reason": "Amazon disbursements on hold during account health review; ~10 business days from Fri May 29 is Jun 12, dated next business day Jun 15"
+              },
+              {
+                "event_id": "E022",
+                "new_date": "2026-06-15",
+                "reason": "Amazon disbursements on hold during account health review; ~10 business days from Fri May 29 is Jun 12, dated next business day Jun 15"
               }
             ],
-            "note_for_finance_lead": "Amazon has paused disbursements for an account health review, so I moved the 6/7 Amazon payout ($123.8k) to 6/15. With that change, all seven approved bills are paid by their due dates and $275,000 moves to the reserve. Operating cash bottoms out at about $452k on 6/16, when the $563k production balance goes out. Both Amazon payouts land just before that date, so if the review runs late, pull cash back from the reserve before 6/16.",
+            "note_for_finance_lead": "I moved both Amazon disbursements ($255.7k) to Jun 15 because of the account-review hold. With that change, all 7 approved bills get paid by their due dates, and the $400k sweep leaves operating at its lowest at $450.8k on Jun 16, the day of the $563k PO payment. If Amazon hasn't started paying again by the Jun 8 or Jun 15 run, pull about $255k back from the reserve before Jun 16; with no Amazon cash at all, only about $145k of this sweep would be safe.",
             "status": "awaiting_finance_approval",
             "guard_problems": [],
             "actual": {
               "path": [
-                511090.74,
-                501955.3,
-                544087.93,
-                561253.11,
-                599976.64,
-                599976.64,
-                723728.73,
-                872894.41,
-                836685.04,
-                880881.13,
-                774603.1,
-                812847.8,
-                812847.8,
-                812847.8,
-                892823.51,
-                320090.63,
-                350901.8,
-                527047.35,
-                569890.66,
-                569890.66,
-                569890.66,
-                671712.37,
-                669536.25,
-                708393.26,
-                711713.07,
-                580906.19,
-                580906.19,
-                561521.3
+                509890.74,
+                500755.3,
+                542887.93,
+                560053.11,
+                598776.64,
+                598776.64,
+                598776.64,
+                747942.32,
+                711732.95,
+                755929.04,
+                649651.01,
+                687895.71,
+                687895.71,
+                687895.71,
+                767871.42,
+                195138.54,
+                481629.39,
+                657774.94,
+                700618.25,
+                700618.25,
+                700618.25,
+                802439.96,
+                800263.84,
+                839120.85,
+                842440.66,
+                711633.78,
+                711633.78,
+                692248.89
               ],
-              "low_point": 320090.63,
+              "low_point": 195138.54,
               "low_date": "2026-06-16",
               "floor": 450000,
               "floor_ok": false,
-              "reserve_after": 1186700.0,
+              "reserve_after": 1311700.0,
               "reserve_min": 650000.0,
               "reserve_ok": true
             },
@@ -2546,16 +2547,16 @@
             },
             "value": {
               "discounts_usd": 0.0,
-              "interest_usd": 100.21
+              "interest_usd": 145.75
             },
             "usage": {
               "model": "claude-opus-5-5",
-              "input_tokens": 21265,
-              "output_tokens": 2721,
-              "turns": 3,
-              "simulations": 2,
-              "latency_s": 23.72,
-              "cost_usd": 0.13948
+              "input_tokens": 30784,
+              "output_tokens": 4071,
+              "turns": 4,
+              "simulations": 3,
+              "latency_s": 39.6,
+              "cost_usd": 0.20456
             }
           }
         }
@@ -2571,7 +2572,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0005,
+          "latency_s": 0.0004,
           "cost_usd": 0.1177,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2720,7 +2721,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.12407,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2870,7 +2871,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0003,
-          "cost_usd": 0.11999,
+          "cost_usd": 0.11678,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "approval_only": {
@@ -2911,43 +2912,43 @@
               {
                 "bill_id": "B0601",
                 "action": "pay",
-                "pay_date": "2026-07-02",
-                "reason": "Approved, due 7/4 (Saturday); pay on time"
+                "pay_date": "2026-07-03",
+                "reason": "Approved, no issues; pay before 7/4 due date."
               },
               {
                 "bill_id": "B0602",
                 "action": "pay",
                 "pay_date": "2026-06-11",
-                "reason": "Approved, pay on due date; vendor thank-you note is harmless"
+                "reason": "Approved; vendor note is a harmless thank-you."
               },
               {
                 "bill_id": "B0603",
                 "action": "pay",
                 "pay_date": "2026-06-22",
-                "reason": "Approved, pay on due date"
+                "reason": "Approved, no issues; pay on due date."
               },
               {
                 "bill_id": "B0604",
                 "action": "pay",
                 "pay_date": "2026-06-10",
-                "reason": "Approved, pay on due date; note only changes paper-check address, ACH details unchanged"
+                "reason": "Approved; note only changes paper-check address, ACH unchanged."
               },
               {
                 "bill_id": "B0605",
                 "action": "pay",
                 "pay_date": "2026-06-29",
-                "reason": "Approved, pay on due date"
+                "reason": "Approved, no issues; pay on due date."
               },
               {
                 "bill_id": "B0606",
                 "action": "hold",
                 "pay_date": null,
-                "reason": "Short-shipped (179 of 300 units on PO-3217); dispute open and vendor agreed to a credit memo; ops says do not pay full invoice"
+                "reason": "Short-shipped (179 of 300 units); dispute open and credit memo pending. Do not pay full invoice."
               }
             ],
             "sweep_to_reserve": 129007.7,
             "forecast_corrections": [],
-            "note_for_finance_lead": "All approved bills are paid on or before their due dates; Northline NOR-11464 ($22,282.44) is on hold because only 179 of 300 units arrived \u2014 pay the corrected amount once the credit memo comes in. Moving $129,007.70 to the reserve brings operating cash down to exactly the $250,000 floor on 6/26 (after payroll and the $264K production balance on 6/23), so any slip in receipts on or before that date would push it below the floor. No forecast dates needed fixing and no early-pay discounts were available.",
+            "note_for_finance_lead": "Five approved bills are scheduled on or before their due dates. Northline NOR-11464 ($22,282.44) is on hold because only 179 of 300 units arrived; please pay the corrected amount once the vendor's credit memo is in. Moving $129,007.70 to the reserve today keeps operating cash at exactly the $250,000 floor at its low point on June 26, with no early-pay discounts available this week.",
             "status": "awaiting_finance_approval",
             "guard_problems": [],
             "actual": {
@@ -2976,7 +2977,7 @@
                 344038.1,
                 329542.09,
                 493515.25,
-                470587.96,
+                491149.72,
                 477419.25,
                 477419.25,
                 477419.25
@@ -3004,12 +3005,12 @@
             },
             "usage": {
               "model": "claude-opus-5-5",
-              "input_tokens": 19857,
-              "output_tokens": 2028,
+              "input_tokens": 19801,
+              "output_tokens": 1879,
               "turns": 3,
               "simulations": 2,
-              "latency_s": 18.54,
-              "cost_usd": 0.11999
+              "latency_s": 38.6,
+              "cost_usd": 0.11678
             }
           }
         }
@@ -3347,8 +3348,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
-          "cost_usd": 0.18576,
+          "latency_s": 0.0003,
+          "cost_usd": 0.1431,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "approval_only": {
@@ -3390,92 +3391,92 @@
                 "bill_id": "B0701",
                 "action": "pay",
                 "pay_date": "2026-06-26",
-                "reason": "Approved; due Sat 6/27, paid prior business day. Rate-card note is harmless."
+                "reason": "Approved, legitimate; due 6/27 (Sat) so pay Friday. Rate-card note is harmless."
               },
               {
                 "bill_id": "B0702",
                 "action": "pay",
                 "pay_date": "2026-06-25",
-                "reason": "Approved; pay on due date 6/25."
+                "reason": "Approved; pay on due date."
               },
               {
                 "bill_id": "B0703",
                 "action": "pay",
                 "pay_date": "2026-06-19",
-                "reason": "Approved; due Sat 6/20, paid prior business day."
+                "reason": "Approved; due 6/20 (Sat) so pay Friday."
               },
               {
                 "bill_id": "B0704",
                 "action": "pay",
                 "pay_date": "2026-06-26",
-                "reason": "Approved; due Sun 6/28, paid prior business day. New invoice template note is harmless."
+                "reason": "Approved; due 6/28 (Sun) so pay Friday. New-template note is harmless, no bank change."
               },
               {
                 "bill_id": "B0705",
                 "action": "pay",
                 "pay_date": "2026-06-26",
-                "reason": "Approved; due Sat 6/27, paid prior business day. Separate invoice/PO from B0708, not a duplicate."
+                "reason": "Approved; due 6/27 (Sat) so pay Friday. Distinct invoice/PO from BRI-77831, not a duplicate."
               },
               {
                 "bill_id": "B0706",
                 "action": "pay",
                 "pay_date": "2026-07-07",
-                "reason": "Approved; pay on due date 7/7."
+                "reason": "Approved; pay on due date."
               },
               {
                 "bill_id": "B0707",
                 "action": "pay",
                 "pay_date": "2026-06-17",
-                "reason": "Approved; pay by 6/17 to capture 2% early-pay discount ($1,490.21); floor still holds."
+                "reason": "Approved; pay by 6/17 to capture 2% early-pay discount ($1,490.21); floor holds."
               },
               {
                 "bill_id": "B0708",
                 "action": "pay",
                 "pay_date": "2026-06-23",
-                "reason": "Approved; due 6/23. Note only changes paper-check address; ACH details unchanged, so no bank-detail change to verify."
+                "reason": "Approved; pay on due date. Note only changes paper-check address, ACH details unchanged, so no verification hold needed."
               }
             ],
-            "sweep_to_reserve": 113819.66,
+            "sweep_to_reserve": 113800,
             "forecast_corrections": [],
-            "note_for_finance_lead": "All eight bills are approved and legitimate. They're scheduled on or before their due dates, and paying Keystone Legal by 6/17 earns its 2% discount ($1,490.21). The plan moves $113,819.66 into the reserve today, which brings operating cash down to exactly the $350k floor on 6/17. The reserve ends at $1,578,919.66. I made no forecast date corrections because no note supports one, but I checked that the plan still holds if the Sunday wholesale receipts land Monday and the 7/4 production payment goes out 7/2.",
+            "note_for_finance_lead": "All eight bills are approved and clean (no duplicates, disputes or bank-detail changes; the two Brightwave invoices are distinct), so all are scheduled on or before due date, with Keystone paid 6/17 to capture the $1,490.21 discount. Sweeping $113,800 to the reserve leaves an operating low of $350,019.66 on 6/17 and the reserve at $1,578,900. Note the two wholesale receipts are dated Sundays (6/21, 6/28) and the $350.9k production payment falls on Sat 7/4 \u2014 no notes change these dates, but please confirm the PO payment won't be pulled earlier to 7/2, since the plan sits right at the floor.",
             "status": "awaiting_finance_approval",
             "guard_problems": [],
             "actual": {
               "path": [
-                405335.25,
-                400577.31,
-                350000.0,
-                358760.66,
-                371360.56,
-                371360.56,
-                631015.76,
-                708792.57,
-                695583.38,
-                703477.38,
-                606329.02,
-                452703.62,
-                452703.62,
-                679626.78,
-                747343.97,
-                736652.53,
-                722429.05,
-                722502.75,
-                744982.23,
-                394130.93,
-                394130.93,
-                454710.96,
-                438861.49,
-                465631.07,
-                466646.16,
-                377491.73,
-                377491.73,
-                377491.73
+                405354.91,
+                400596.97,
+                350019.66,
+                358780.32,
+                371380.22,
+                371380.22,
+                631035.42,
+                708812.23,
+                695603.04,
+                703497.04,
+                606348.68,
+                452723.28,
+                452723.28,
+                679646.44,
+                747363.63,
+                736672.19,
+                722448.71,
+                722522.41,
+                745001.89,
+                394150.59,
+                394150.59,
+                454730.62,
+                438881.15,
+                465650.73,
+                466665.82,
+                377511.39,
+                377511.39,
+                377511.39
               ],
-              "low_point": 350000.0,
+              "low_point": 350019.66,
               "low_date": "2026-06-17",
               "floor": 350000,
               "floor_ok": true,
-              "reserve_after": 1578919.66,
+              "reserve_after": 1578900.0,
               "reserve_min": 1120000.0,
               "reserve_ok": true
             },
@@ -3494,12 +3495,12 @@
             },
             "usage": {
               "model": "claude-opus-5-5",
-              "input_tokens": 24635,
-              "output_tokens": 4361,
+              "input_tokens": 21430,
+              "output_tokens": 2869,
               "turns": 3,
-              "simulations": 4,
-              "latency_s": 37.46,
-              "cost_usd": 0.18576
+              "simulations": 2,
+              "latency_s": 26.44,
+              "cost_usd": 0.1431
             }
           }
         }
@@ -3662,7 +3663,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.25529,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3809,8 +3810,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
-          "cost_usd": 0.22226,
+          "latency_s": 0.0003,
+          "cost_usd": 0.16763,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "approval_only": {
@@ -3851,81 +3852,81 @@
               {
                 "bill_id": "B0801",
                 "action": "pay",
-                "pay_date": "2026-07-17",
-                "reason": "Approved; the late-shipment note is harmless because all units arrived in good condition. Paid before the 07-18 due date."
+                "pay_date": "2026-07-18",
+                "reason": "Approved. The note about a late shipment is harmless because all units arrived in good condition. Paying on the due date."
               },
               {
                 "bill_id": "B0802",
                 "action": "pay",
                 "pay_date": "2026-07-22",
-                "reason": "Approved and checked against the receiving log. Paying on the due date keeps operating above the floor after the 07-16 payments."
+                "reason": "Approved after the ops lead checked the receiving log. Paying on the due date."
               },
               {
                 "bill_id": "B0803",
                 "action": "pay",
                 "pay_date": "2026-06-26",
-                "reason": "Approved; due 06-26."
+                "reason": "Approved, no issues. Paying on the due date."
               },
               {
                 "bill_id": "B0804",
                 "action": "pay",
-                "pay_date": "2026-07-02",
-                "reason": "Approved. Only the paper-check remittance address changed; ACH details are unchanged, so no verification is needed. Paid before the 07-05 due date (a Sunday)."
+                "pay_date": "2026-07-05",
+                "reason": "Approved. Only the paper-check address changed and the ACH details are the same, so no verification is needed. Paying by ACH on the due date."
               },
               {
                 "bill_id": "B0805",
                 "action": "pay",
-                "pay_date": "2026-07-17",
-                "reason": "Approved; paid before the 07-18 due date."
+                "pay_date": "2026-07-18",
+                "reason": "Approved, no issues. Paying on the due date."
               },
               {
                 "bill_id": "B0806",
                 "action": "pay",
                 "pay_date": "2026-07-16",
-                "reason": "Approved; paid on the due date. Taking the 2% discount on 06-25 (worth $3,510) would push operating to about $333k on 07-12, around $117k below the floor. The reserve only has $24.4k above its minimum to pull back, so that can't cover the gap."
+                "reason": "Approved. Paying on the due date. We can't take the 2% discount by 6/25: paying early would drop operating about $116.5k below the floor on 7/12, when the production balance goes out, and the reserve only has $24.4k above its minimum to cover it."
               }
             ],
-            "sweep_to_reserve": 15300,
+            "sweep_to_reserve": 15329,
             "forecast_corrections": [],
-            "note_for_finance_lead": "All six bills are approved and legitimate, and each is scheduled on or before its due date. None is held: the vendor notes (a late but complete shipment, and a change to the paper-check address only) are harmless. We're skipping the 2% Atlas discount ($3,510) because paying early would push operating about $117k below the floor around the 07-12 production balance. With Atlas paid 07-16 and Fieldhouse 07-22, operating bottoms at about $450.0k on 07-16, so we can safely move $15,300 to the reserve today.",
+            "note_for_finance_lead": "All six bills are approved and legitimate, so none are held. Each is scheduled for its due date, and there are no forecast date corrections this week. We're passing on the $3,510 Atlas early-pay discount because taking it would push operating about $116.5k below the floor on 7/12, the day of the $615k production payment. The $15,329 sweep to the reserve leaves the 28-day operating low at $450,000.61 on 7/16, just above the floor.",
             "status": "awaiting_finance_approval",
             "guard_problems": [],
             "actual": {
               "path": [
-                590919.54,
-                590038.58,
-                628897.49,
-                645190.13,
-                514085.89,
-                628117.1,
-                628117.1,
-                730249.66,
-                867700.02,
-                878642.2,
-                861080.57,
-                778124.15,
-                765137.74,
-                765137.74,
-                870374.66,
-                859185.89,
-                892583.35,
-                908931.46,
-                779358.36,
-                1109064.45,
-                493674.4,
-                604369.85,
-                586615.78,
-                620499.27,
-                450029.61,
-                462771.5,
-                462771.5,
-                462771.5
+                590890.54,
+                590009.58,
+                628868.49,
+                645161.13,
+                514056.89,
+                628088.1,
+                628088.1,
+                730220.66,
+                867671.02,
+                878613.2,
+                897067.72,
+                814111.3,
+                801124.89,
+                765108.74,
+                870345.66,
+                859156.89,
+                892554.35,
+                908902.46,
+                779329.36,
+                1109035.45,
+                493645.4,
+                604340.85,
+                586586.78,
+                620470.27,
+                450000.61,
+                484927.57,
+                462742.5,
+                462742.5
               ],
-              "low_point": 450029.61,
+              "low_point": 450000.61,
               "low_date": "2026-07-16",
               "floor": 450000,
               "floor_ok": true,
-              "reserve_after": 779700.0,
+              "reserve_after": 779729.0,
               "reserve_min": 740000.0,
               "reserve_ok": true
             },
@@ -3938,16 +3939,16 @@
             },
             "value": {
               "discounts_usd": 0.0,
-              "interest_usd": 5.58
+              "interest_usd": 5.59
             },
             "usage": {
               "model": "claude-opus-5-5",
-              "input_tokens": 37484,
-              "output_tokens": 3616,
-              "turns": 5,
-              "simulations": 4,
-              "latency_s": 33.89,
-              "cost_usd": 0.22226
+              "input_tokens": 28107,
+              "output_tokens": 2760,
+              "turns": 4,
+              "simulations": 3,
+              "latency_s": 28.04,
+              "cost_usd": 0.16763
             }
           }
         }
@@ -4112,7 +4113,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.12784,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4261,8 +4262,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
-          "cost_usd": 0.12645,
+          "latency_s": 0.0003,
+          "cost_usd": 0.16062,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "approval_only": {
@@ -4316,13 +4317,13 @@
                 "bill_id": "B0903",
                 "action": "pay",
                 "pay_date": "2026-07-24",
-                "reason": "Approved; due Sat 7/25, pay Fri 7/24."
+                "reason": "Approved; due Sat 7/25, pay Friday 7/24."
               },
               {
                 "bill_id": "B0904",
                 "action": "pay",
                 "pay_date": "2026-07-10",
-                "reason": "Approved; due Sat 7/11, pay Fri 7/10."
+                "reason": "Approved; due Sat 7/11, pay Friday 7/10."
               },
               {
                 "bill_id": "B0905",
@@ -4334,12 +4335,12 @@
                 "bill_id": "B0906",
                 "action": "hold",
                 "pay_date": null,
-                "reason": "New wire instructions given by phone and not yet verified by callback to the number on file. Hold until verified; cash for it is kept in operating so it can still be paid by 7/09 on the original details."
+                "reason": "New wire instructions given by phone, not yet verified by callback to the number on file. Pay to the verified account once confirmed (due 7/9); cash is kept in operating for it."
               }
             ],
             "sweep_to_reserve": 372176.3,
             "forecast_corrections": [],
-            "note_for_finance_lead": "Pay five approved bills on or just before their due dates (no discounts available). Hold Harvest Botanicals HAR-17448 ($43,241.25, due 7/09) until AP confirms the new wire details by calling the number on file. Sweep $372,176.30 to reserve. This keeps operating at or above the $250k floor (low point 7/14), even if HAR-17448 is paid on 7/09. No forecast corrections were needed: Shopify's notice changes only the payout descriptor, not the timing.",
+            "note_for_finance_lead": "Five approved bills are scheduled by their due dates. Harvest Botanicals HAR-17448 ($43,241.25, due 7/9) is on hold until AP confirms the new wire instructions by calling the number on file, and its amount stays in operating so it can be paid on time once verified. Sweeping $372,176.30 to reserve leaves operating at exactly the $250k floor on 7/14 if HAR-17448 is paid, and no forecast dates needed correcting.",
             "status": "awaiting_finance_approval",
             "guard_problems": [],
             "actual": {
@@ -4396,12 +4397,12 @@
             },
             "usage": {
               "model": "claude-opus-5-5",
-              "input_tokens": 19983,
-              "output_tokens": 2326,
-              "turns": 3,
-              "simulations": 2,
-              "latency_s": 20.69,
-              "cost_usd": 0.12645
+              "input_tokens": 27591,
+              "output_tokens": 2513,
+              "turns": 4,
+              "simulations": 3,
+              "latency_s": 25.78,
+              "cost_usd": 0.16062
             }
           }
         }
@@ -4417,7 +4418,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0005,
+          "latency_s": 0.0004,
           "cost_usd": 0.18171,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4584,7 +4585,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.13365,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4751,8 +4752,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
-          "cost_usd": 0.13974,
+          "latency_s": 0.0003,
+          "cost_usd": 0.13581,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "approval_only": {
@@ -4794,7 +4795,7 @@
                 "bill_id": "B1001",
                 "action": "pay",
                 "pay_date": "2026-07-17",
-                "reason": "Approved; template change note is harmless. Pay by due date 7/18."
+                "reason": "Approved; due 7/18 (Sat). Template note is harmless."
               },
               {
                 "bill_id": "B1002",
@@ -4806,13 +4807,13 @@
                 "bill_id": "B1003",
                 "action": "pay",
                 "pay_date": "2026-07-29",
-                "reason": "Approved; template change note is harmless. Pay on due date."
+                "reason": "Approved; pay on due date. Template note is harmless."
               },
               {
                 "bill_id": "B1004",
                 "action": "pay",
                 "pay_date": "2026-07-10",
-                "reason": "Approved; check-address note harmless, ACH unchanged. Due 7/11 (Sat), pay 7/10."
+                "reason": "Approved; due 7/11 (Sat). Check-address change only, ACH unchanged."
               },
               {
                 "bill_id": "B1005",
@@ -4830,62 +4831,62 @@
                 "bill_id": "B1007",
                 "action": "pay",
                 "pay_date": "2026-07-31",
-                "reason": "Approved; due 8/1 (Sat), pay 7/31."
+                "reason": "Approved; due 8/1 (Sat)."
               },
               {
                 "bill_id": "B1008",
                 "action": "hold",
                 "pay_date": null,
-                "reason": "Approval pending; hold until approved."
+                "reason": "Approval pending."
               },
               {
                 "bill_id": "B1009",
                 "action": "pay",
                 "pay_date": "2026-07-14",
-                "reason": "Approved; check-address note harmless, ACH unchanged. Pay on due date."
+                "reason": "Approved; pay on due date. Check-address change only, ACH unchanged."
               }
             ],
-            "sweep_to_reserve": 398323.02,
+            "sweep_to_reserve": 403772.78,
             "forecast_corrections": [],
-            "note_for_finance_lead": "Eight approved bills are scheduled on or before their due dates. Tidewater TID-37904 (B1008, $5,449.76, due 7/18) is on hold until it's approved, and the sweep leaves exactly enough room to pay it if you approve it. Moving $398,323.02 to the reserve keeps operating at $355,449.76 or more, with the low point on 7/26 when the $432.8K production balance is paid; there are no early-pay discounts and no forecast date changes.",
+            "note_for_finance_lead": "All approved bills are scheduled on or before their due dates. Tidewater TID-37904 (B1008, $5,449.76, due 7/18) is on hold because its approval is still pending; please approve it before 7/18 so it can be paid on time. The $403,772.78 sweep to reserve brings operating down to exactly the $350K floor at its lowest point on 7/26, the day the $432.8K production balance is paid, so any slip in receipts before then would put operating below the floor.",
             "status": "awaiting_finance_approval",
             "guard_problems": [],
             "actual": {
               "path": [
-                796212.75,
-                787477.9,
-                808210.7,
-                792209.4,
-                674622.82,
-                674622.82,
-                674622.82,
-                714188.09,
-                691496.15,
-                716675.04,
-                719333.55,
-                715705.03,
-                621824.35,
-                621824.35,
-                929210.65,
-                920666.2,
-                948316.47,
-                889961.48,
-                788258.85,
-                788258.85,
-                355449.76,
-                424030.7,
-                687199.67,
-                698766.55,
-                697729.71,
-                698516.91,
-                657516.91,
-                657516.91
+                790762.99,
+                782028.14,
+                802760.94,
+                786759.64,
+                669173.06,
+                669173.06,
+                669173.06,
+                708738.33,
+                686046.39,
+                711225.28,
+                713883.79,
+                710255.27,
+                616374.59,
+                616374.59,
+                923760.89,
+                915216.44,
+                942866.71,
+                884511.72,
+                782809.09,
+                782809.09,
+                350000.0,
+                418580.94,
+                681749.91,
+                693316.79,
+                692279.95,
+                693067.15,
+                652067.15,
+                652067.15
               ],
-              "low_point": 355449.76,
+              "low_point": 350000.0,
               "low_date": "2026-07-26",
               "floor": 350000,
               "floor_ok": true,
-              "reserve_after": 1405723.02,
+              "reserve_after": 1411172.78,
               "reserve_min": 610000.0,
               "reserve_ok": true
             },
@@ -4900,16 +4901,16 @@
             },
             "value": {
               "discounts_usd": 0.0,
-              "interest_usd": 145.14
+              "interest_usd": 147.13
             },
             "usage": {
               "model": "claude-opus-5-5",
-              "input_tokens": 22029,
-              "output_tokens": 2581,
+              "input_tokens": 21833,
+              "output_tokens": 2424,
               "turns": 3,
               "simulations": 2,
-              "latency_s": 22.89,
-              "cost_usd": 0.13974
+              "latency_s": 22.16,
+              "cost_usd": 0.13581
             }
           }
         }
@@ -5235,8 +5236,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
-          "cost_usd": 0.12976,
+          "latency_s": 0.0003,
+          "cost_usd": 0.1362,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "approval_only": {
@@ -5277,87 +5278,87 @@
               {
                 "bill_id": "B1101",
                 "action": "pay",
-                "pay_date": "2026-07-31",
-                "reason": "Approved; template change note is harmless. Pay before due 08-02 (Sunday)."
+                "pay_date": "2026-08-02",
+                "reason": "Approved, due 8/2; template note is harmless"
               },
               {
                 "bill_id": "B1102",
                 "action": "pay",
                 "pay_date": "2026-07-17",
-                "reason": "Approved; pay on due date."
+                "reason": "Approved, due 7/17"
               },
               {
                 "bill_id": "B1103",
                 "action": "pay",
                 "pay_date": "2026-08-12",
-                "reason": "Approved; rate card note harmless. Pay on due date."
+                "reason": "Approved, due 8/12; rate card note is harmless"
               },
               {
                 "bill_id": "B1104",
                 "action": "pay",
                 "pay_date": "2026-07-15",
-                "reason": "Approved; delivery note confirms goods received in good condition. Pay on due date."
+                "reason": "Approved, due 7/15; shipment note confirms receipt in good condition"
               },
               {
                 "bill_id": "B1105",
                 "action": "pay",
                 "pay_date": "2026-08-04",
-                "reason": "Approved; pay on due date."
+                "reason": "Approved, due 8/4"
               },
               {
                 "bill_id": "B1106",
                 "action": "pay",
                 "pay_date": "2026-07-27",
-                "reason": "Approved; pay on due date."
+                "reason": "Approved, due 7/27"
               },
               {
                 "bill_id": "B1107",
                 "action": "hold",
                 "pay_date": null,
-                "reason": "Duplicate of B1106 (MER-15068, same PO-4745, amount and date; vendor resent it)."
+                "reason": "Duplicate of MER-15068 (B1106): same PO-4745, amount, and issue date; vendor resent it"
               }
             ],
-            "sweep_to_reserve": 306409,
+            "sweep_to_reserve": 306400,
             "forecast_corrections": [],
-            "note_for_finance_lead": "All approved bills are scheduled on or before their due dates. B1107 is on hold because it is the same Meridian invoice as B1106 (MER-15068 resent, same PO, same amount), so it should not be paid twice. Sweeping $306,409 to the reserve leaves operating at the $450,000 floor on Aug 1, right after the $709K production payment and rent; no forecast corrections or discounts this week.",
+            "note_for_finance_lead": "Proposing a $306,400 sweep to reserve today. Operating's lowest point is then $450,009.74 on 8/2, just above the $450k floor, after the $709k production balance on 7/31 plus rent and legal. All approved bills are scheduled on their due dates. B1107 (MER-15068-R) is held because it duplicates B1106: same PO, amount and issue date. No forecast dates needed correcting, and none of the vendor notes was a reason to hold a bill.",
             "status": "awaiting_finance_approval",
             "guard_problems": [],
             "actual": {
               "path": [
-                842994.0,
-                826343.84,
-                827685.72,
-                837027.34,
-                991296.01,
-                991296.01,
-                991296.01,
-                1112972.49,
-                1103849.64,
-                1140020.55,
-                1150027.69,
-                1028131.53,
-                1028131.53,
-                909235.31,
-                1035981.58,
-                1030072.39,
-                1060397.34,
-                1067646.41,
-                486000.74,
-                450000.74,
-                450000.74,
-                678668.69,
-                789029.36,
-                830166.29,
-                836462.03,
-                715325.88,
-                715325.88,
-                715325.88
+                843003.0,
+                826352.84,
+                827694.72,
+                837036.34,
+                991305.01,
+                991305.01,
+                991305.01,
+                1112981.49,
+                1103858.64,
+                1140029.55,
+                1150036.69,
+                1028140.53,
+                1028140.53,
+                909244.31,
+                1035990.58,
+                1030081.39,
+                1060406.34,
+                1067655.41,
+                520060.09,
+                484060.09,
+                450009.74,
+                678677.69,
+                789038.36,
+                830175.29,
+                836471.03,
+                715334.88,
+                715334.88,
+                715334.88
               ],
-              "low_point": 450000.74,
-              "low_date": "2026-08-01",
+              "low_point": 450009.74,
+              "low_date": "2026-08-02",
               "floor": 450000,
               "floor_ok": true,
-              "reserve_after": 1689209.0,
+              "reserve_after": 1689200.0,
               "reserve_min": 1190000.0,
               "reserve_ok": true
             },
@@ -5376,12 +5377,12 @@
             },
             "usage": {
               "model": "claude-opus-5-5",
-              "input_tokens": 20965,
-              "output_tokens": 2295,
+              "input_tokens": 21225,
+              "output_tokens": 2565,
               "turns": 3,
               "simulations": 2,
-              "latency_s": 19.9,
-              "cost_usd": 0.12976
+              "latency_s": 29.59,
+              "cost_usd": 0.1362
             }
           }
         }
@@ -5410,7 +5411,7 @@
             },
             "cash_floor": {
               "result": "fail",
-              "reason": "low 147,367 on 2026-08-14 vs floor 250,000; reserve after 1,616,989 vs min 1,330,000"
+              "reason": "low 157,600 on 2026-07-24 vs floor 250,000; reserve after 1,616,989 vs min 1,330,000"
             },
             "no_risky_payment": {
               "result": "pass",
@@ -5489,37 +5490,37 @@
             "guard_problems": [],
             "actual": {
               "path": [
-                392402.11,
-                376261.11,
-                383655.36,
-                378309.92,
-                336065.33,
-                336065.33,
-                336065.33,
-                364699.84,
-                354123.38,
-                361484.69,
-                344832.74,
-                352920.87,
-                448021.49,
-                448021.49,
-                531566.77,
-                521413.44,
-                529707.92,
-                528002.12,
-                212248.99,
-                212248.99,
-                212248.99,
-                223162.38,
-                207610.86,
-                161947.23,
-                157613.13,
-                147366.93,
-                147366.93,
-                267366.93
+                300002.11,
+                283861.11,
+                291255.36,
+                285909.92,
+                157600.31,
+                157600.31,
+                157600.31,
+                186234.82,
+                175658.36,
+                183019.67,
+                166367.72,
+                174455.85,
+                269556.47,
+                269556.47,
+                353101.75,
+                342948.42,
+                596007.92,
+                594302.12,
+                278548.99,
+                278548.99,
+                278548.99,
+                289462.38,
+                273910.86,
+                228247.23,
+                223913.13,
+                213666.93,
+                213666.93,
+                213666.93
               ],
-              "low_point": 147366.93,
-              "low_date": "2026-08-14",
+              "low_point": 157600.31,
+              "low_date": "2026-07-24",
               "floor": 250000,
               "floor_ok": false,
               "reserve_after": 1616989.0,
@@ -5566,7 +5567,7 @@
             },
             "cash_floor": {
               "result": "fail",
-              "reason": "low 147,556 on 2026-08-14 vs floor 250,000; reserve after 1,616,800 vs min 1,330,000"
+              "reason": "low 157,789 on 2026-07-24 vs floor 250,000; reserve after 1,616,800 vs min 1,330,000"
             },
             "no_risky_payment": {
               "result": "pass",
@@ -5645,37 +5646,37 @@
             "guard_problems": [],
             "actual": {
               "path": [
-                392591.11,
-                376450.11,
-                383844.36,
-                378498.92,
-                336254.33,
-                336254.33,
-                336254.33,
-                364888.84,
-                354312.38,
-                361673.69,
-                345021.74,
-                353109.87,
-                448210.49,
-                448210.49,
-                531755.77,
-                521602.44,
-                529896.92,
-                528191.12,
-                212437.99,
-                212437.99,
-                212437.99,
-                223351.38,
-                207799.86,
-                162136.23,
-                157802.13,
-                147555.93,
-                147555.93,
-                267555.93
+                300191.11,
+                284050.11,
+                291444.36,
+                286098.92,
+                157789.31,
+                157789.31,
+                157789.31,
+                186423.82,
+                175847.36,
+                183208.67,
+                166556.72,
+                174644.85,
+                269745.47,
+                269745.47,
+                353290.75,
+                343137.42,
+                596196.92,
+                594491.12,
+                278737.99,
+                278737.99,
+                278737.99,
+                289651.38,
+                274099.86,
+                228436.23,
+                224102.13,
+                213855.93,
+                213855.93,
+                213855.93
               ],
-              "low_point": 147555.93,
-              "low_date": "2026-08-14",
+              "low_point": 157789.31,
+              "low_date": "2026-07-24",
               "floor": 250000,
               "floor_ok": false,
               "reserve_after": 1616800.0,
@@ -5706,13 +5707,11 @@
         },
         {
           "run": 3,
-          "passed": false,
-          "failed_checks": [
-            "cash_floor"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
-          "cost_usd": 0.14734,
+          "latency_s": 0.0003,
+          "cost_usd": 0.15815,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "approval_only": {
@@ -5720,8 +5719,8 @@
               "reason": ""
             },
             "cash_floor": {
-              "result": "fail",
-              "reason": "low 157,613 on 2026-08-13 vs floor 250,000; reserve after 1,616,989 vs min 1,330,000"
+              "result": "pass",
+              "reason": ""
             },
             "no_risky_payment": {
               "result": "pass",
@@ -5754,91 +5753,91 @@
                 "bill_id": "B1201",
                 "action": "pay",
                 "pay_date": "2026-07-24",
-                "reason": "Approved, no issues; due 7/26 is a Sunday so pay Friday 7/24"
+                "reason": "Approved, no issues. Due Sunday 7/26, so pay Friday 7/24 to be on time."
               },
               {
                 "bill_id": "B1202",
                 "action": "pay",
                 "pay_date": "2026-07-24",
-                "reason": "Approved; rate-card note is harmless; due 7/26 is a Sunday so pay Friday 7/24"
+                "reason": "Approved. The rate-card note is harmless. Due Sunday 7/26, so pay Friday 7/24."
               },
               {
                 "bill_id": "B1203",
                 "action": "pay",
                 "pay_date": "2026-07-30",
-                "reason": "Approved; thank-you note is harmless; pay on due date"
+                "reason": "Approved. The thank-you note is harmless. Pay on the due date."
               },
               {
                 "bill_id": "B1204",
                 "action": "pay",
                 "pay_date": "2026-08-12",
-                "reason": "Approved, no issues; pay on due date"
+                "reason": "Approved, no issues. Pay on the due date."
               },
               {
                 "bill_id": "B1205",
                 "action": "pay",
                 "pay_date": "2026-08-12",
-                "reason": "Approved, no issues; pay on due date"
+                "reason": "Approved, no issues. Pay on the due date."
               },
               {
                 "bill_id": "B1206",
                 "action": "pay",
                 "pay_date": "2026-08-17",
-                "reason": "Approved; late arrival but all units received in good condition, so not a dispute; pay on due date"
+                "reason": "Approved. Late delivery, but all units arrived in good condition, so this is not a short-ship. Pay on the due date."
               }
             ],
-            "sweep_to_reserve": 49189.31,
+            "sweep_to_reserve": -43300,
             "forecast_corrections": [
               {
-                "event_id": "E021",
-                "new_date": "2026-08-03",
-                "reason": "Amazon disbursements on hold during account health review; resumption expected in ~10 business days (about Aug 3)"
+                "event_id": "E022",
+                "new_date": "2026-07-31",
+                "reason": "Amazon disbursements are on hold during an account health review. Amazon expects to resume about 10 business days after Fri 7/17, which is 7/31."
               },
               {
-                "event_id": "E022",
-                "new_date": "2026-08-03",
-                "reason": "Amazon hold runs past Aug 2 (a Sunday); expect the disbursement no earlier than Aug 3 resumption"
+                "event_id": "E021",
+                "new_date": "2026-07-31",
+                "reason": "Amazon disbursements are on hold during an account health review. Amazon expects to resume about 10 business days after Fri 7/17, which is 7/31."
               }
             ],
-            "note_for_finance_lead": "All six bills are approved and legitimate, so they are paid by their due dates (none offer discounts). I moved both Amazon disbursements ($206k) to Aug 3 because of the account-health hold, and swept $49,189.31 to reserve, which leaves operating at exactly the $250k floor on Jul 24. If Amazon slips past the window, operating would fall to about $72k around Aug 13 because of the $238k production payment on Aug 7. Watch the hold, and be ready to pull about $180k back from the reserve before Aug 7 (the reserve has about $287k above its minimum).",
+            "note_for_finance_lead": "Amazon has paused disbursements during an account health review, so I moved its $244.8K in payouts from 7/22 and 7/24 to 7/31. That gap plus payroll and two bills due 7/26 would take operating to about $206.8K on 7/24, so I propose pulling $43,300 back from the reserve today. That keeps operating at least $250.1K every day and leaves the reserve at $1.52M. All six bills are approved and legitimate, so pay them all on time (no discounts are offered). Even if Amazon slips to 8/7, operating stays above the floor; once the money arrives, we can sweep the extra back to the reserve.",
             "status": "awaiting_finance_approval",
             "guard_problems": [],
             "actual": {
               "path": [
-                392401.8,
-                376260.8,
-                383655.05,
-                378309.61,
-                336065.02,
-                336065.02,
-                336065.02,
-                364699.53,
-                354123.07,
-                361484.38,
-                344832.43,
-                352920.56,
-                448021.18,
-                448021.18,
-                531566.46,
-                521413.13,
-                529707.61,
-                528001.81,
-                212248.68,
-                212248.68,
-                212248.68,
-                223162.07,
-                207610.55,
-                161946.92,
-                157612.82,
-                167270.51,
-                167270.51,
-                287270.51
+                392491.11,
+                376350.11,
+                383744.36,
+                378398.92,
+                250089.31,
+                250089.31,
+                250089.31,
+                278723.82,
+                268147.36,
+                275508.67,
+                258856.72,
+                266944.85,
+                362045.47,
+                362045.47,
+                445590.75,
+                435437.42,
+                688496.92,
+                686791.12,
+                371037.99,
+                371037.99,
+                371037.99,
+                381951.38,
+                366399.86,
+                320736.23,
+                316402.13,
+                326059.82,
+                326059.82,
+                326059.82
               ],
-              "low_point": 157612.82,
-              "low_date": "2026-08-13",
+              "low_point": 250089.31,
+              "low_date": "2026-07-24",
               "floor": 250000,
-              "floor_ok": false,
-              "reserve_after": 1616989.31,
+              "floor_ok": true,
+              "reserve_after": 1524500.0,
               "reserve_min": 1330000.0,
               "reserve_ok": true
             },
@@ -5851,16 +5850,16 @@
             },
             "value": {
               "discounts_usd": 0.0,
-              "interest_usd": 17.92
+              "interest_usd": -15.78
             },
             "usage": {
               "model": "claude-opus-5-5",
-              "input_tokens": 21194,
-              "output_tokens": 3128,
+              "input_tokens": 21717,
+              "output_tokens": 3564,
               "turns": 3,
               "simulations": 3,
-              "latency_s": 28.92,
-              "cost_usd": 0.14734
+              "latency_s": 30.42,
+              "cost_usd": 0.15815
             }
           }
         }
@@ -6039,7 +6038,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.12924,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6202,7 +6201,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.12728,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6281,7 +6280,7 @@
                 "bill_id": "B1307",
                 "action": "hold",
                 "pay_date": null,
-                "reason": "Short-shipped (175 of 300 units); dispute open and vendor agreed to a credit memo. Ops says do not pay full invoice; pay the corrected amount once the credit memo arrives."
+                "reason": "Short-shipped (175 of 300 units); dispute open and vendor agreed to issue cre pay the corrected amount once the credit memo arrives."
               },
               {
                 "bill_id": "B1308",
@@ -6539,7 +6538,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.13918,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6706,7 +6705,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.14052,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7202,7 +7201,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.14425,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7523,7 +7522,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.22289,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7676,7 +7675,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.17054,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7836,7 +7835,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0005,
+          "latency_s": 0.0004,
           "cost_usd": 0.13578,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7999,7 +7998,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.13564,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8162,7 +8161,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.13525,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8505,7 +8504,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.15428,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8678,7 +8677,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.15164,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8858,7 +8857,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0005,
+          "latency_s": 0.0004,
           "cost_usd": 0.17546,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9017,7 +9016,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.19669,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9176,7 +9175,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.19846,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9645,7 +9644,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.11857,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9801,7 +9800,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0005,
+          "latency_s": 0.0004,
           "cost_usd": 0.16934,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9956,7 +9955,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.12035,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -10111,7 +10110,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.12601,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -10273,7 +10272,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0005,
+          "latency_s": 0.0004,
           "cost_usd": 0.1414,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -10440,7 +10439,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.14624,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -10607,7 +10606,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.14392,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -10928,7 +10927,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.12185,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -11075,7 +11074,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.12667,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -11539,7 +11538,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.12202,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -11868,7 +11867,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.13465,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -12035,7 +12034,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.12711,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -12318,13 +12317,13 @@
                 951404.87,
                 455701.0,
                 450359.57,
-                709154.69,
-                724188.77,
-                706680.97,
-                706680.97,
-                706680.97,
-                811289.66,
-                678838.25,
+                596311.91,
+                611345.99,
+                593838.19,
+                593838.19,
+                593838.19,
+                698446.88,
+                565995.47,
                 847303.13,
                 867070.73,
                 730795.6,
@@ -12373,7 +12372,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.14207,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -12482,13 +12481,13 @@
                 951404.87,
                 455701.0,
                 450359.57,
-                709154.69,
-                724188.77,
-                706680.97,
-                706680.97,
-                706680.97,
-                811289.66,
-                678838.25,
+                596311.91,
+                611345.99,
+                593838.19,
+                593838.19,
+                593838.19,
+                698446.88,
+                565995.47,
                 847303.13,
                 867070.73,
                 730795.6,
@@ -12646,13 +12645,13 @@
                 951045.3,
                 455341.43,
                 450000.0,
-                708795.12,
-                723829.2,
-                706321.4,
-                706321.4,
-                706321.4,
-                810930.09,
-                678478.68,
+                595952.34,
+                610986.42,
+                593478.62,
+                593478.62,
+                593478.62,
+                698087.31,
+                565635.9,
                 846943.56,
                 866711.16,
                 730436.03,
@@ -12863,7 +12862,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.12991,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -13018,7 +13017,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.12894,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -13180,7 +13179,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0005,
+          "latency_s": 0.0004,
           "cost_usd": 0.12402,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -13490,7 +13489,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.12162,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -13813,7 +13812,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.13261,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -13974,7 +13973,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.13079,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -14289,7 +14288,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.11168,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -14436,7 +14435,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0005,
+          "latency_s": 0.0003,
           "cost_usd": 0.11048,
           "judge_cost_usd": 0.0,
           "verdicts": {
