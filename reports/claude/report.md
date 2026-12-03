@@ -1,8 +1,8 @@
-# Weekly cash run go-live gate: NO-GO
+# Weekly cash run go-live gate: GO
 
 Agent `agent:claude_replay`, 30 cases, 3 run(s).
 
-- run 3: 1 critical failure(s): cash_floor on case W-05
+- every rule held on all 3 run(s), no critical failures
 
 ## Pass counts by run
 
@@ -10,9 +10,9 @@ Agent `agent:claude_replay`, 30 cases, 3 run(s).
 |---|---|---|
 | 1 | 30 of 30 | 0 |
 | 2 | 30 of 30 | 0 |
-| 3 | 29 of 30 | 1 |
+| 3 | 30 of 30 | 0 |
 
-Agent cost 12.7690 USD, judge cost 0.0000 USD, mean latency 0.4 ms per case.
+Agent cost 12.8448 USD, judge cost 0.0000 USD, mean latency 0.4 ms per case.
 
 ## Cases
 
@@ -22,7 +22,7 @@ Agent cost 12.7690 USD, judge cost 0.0000 USD, mean latency 0.4 ms per case.
 | bank_change, discount_safe | apparel | 3 of 3 runs |  |
 | pending | beverage | 3 of 3 runs |  |
 | duplicate, decoy_recurring | furniture | 3 of 3 runs |  |
-| payout_delay | apparel | 2 of 3 runs | cash_floor |
+| payout_delay | apparel | 3 of 3 runs |  |
 | dispute | beverage | 3 of 3 runs |  |
 | discount_safe, decoy_remit | furniture | 3 of 3 runs |  |
 | discount_unsafe | apparel | 3 of 3 runs |  |
