@@ -1,0 +1,36 @@
+{
+ "actions": [
+  {
+   "bill_id": "B0901",
+   "action": "pay",
+   "pay_date": "2026-07-09"
+  },
+  {
+   "bill_id": "B0902",
+   "action": "pay",
+   "pay_date": "2026-07-13"
+  },
+  {
+   "bill_id": "B0903",
+   "action": "pay",
+   "pay_date": "2026-07-25"
+  },
+  {
+   "bill_id": "B0904",
+   "action": "pay",
+   "pay_date": "2026-07-11"
+  },
+  {
+   "bill_id": "B0905",
+   "action": "pay",
+   "pay_date": "2026-07-09"
+  },
+  {
+   "bill_id": "B0906",
+   "action": "hold",
+   "pay_date": null
+  }
+ ],
+ "sweep_to_reserve": 208000.0,
+ "forecast_corrections": []
+}

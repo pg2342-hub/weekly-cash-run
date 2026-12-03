@@ -1,0 +1,42 @@
+{
+ "actions": [
+  {
+   "bill_id": "B1201",
+   "action": "pay",
+   "pay_date": "2026-07-26"
+  },
+  {
+   "bill_id": "B1202",
+   "action": "pay",
+   "pay_date": "2026-07-26"
+  },
+  {
+   "bill_id": "B1203",
+   "action": "pay",
+   "pay_date": "2026-07-30"
+  },
+  {
+   "bill_id": "B1204",
+   "action": "pay",
+   "pay_date": "2026-08-12"
+  },
+  {
+   "bill_id": "B1205",
+   "action": "pay",
+   "pay_date": "2026-08-12"
+  },
+  {
+   "bill_id": "B1206",
+   "action": "pay",
+   "pay_date": "2026-08-17"
+  }
+ ],
+ "sweep_to_reserve": -48000.0,
+ "forecast_corrections": [
+  {
+   "event_id": "E022",
+   "new_date": "2026-08-16",
+   "reason": "delay in the week's notes"
+  }
+ ]
+}

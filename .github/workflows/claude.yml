@@ -1,0 +1,63 @@
+name: claude runs
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - cashrun/agent.py
+      - scripts/record_claude.py
+permissions:
+  contents: write
+jobs:
+  record:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {run: 1, flag: ""}
+          - {run: 2, flag: ""}
+          - {run: 3, flag: ""}
+          - {run: 1, flag: "--no-sim"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Claude plans each brand-week
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          test -n "$ANTHROPIC_API_KEY" || { echo "Add the ANTHROPIC_API_KEY repository secret first"; exit 1; }
+          python scripts/record_claude.py --run ${{ matrix.run }} ${{ matrix.flag }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: run-${{ matrix.run }}${{ matrix.flag }}
+          path: runs/
+  commit:
+    needs: record
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: run-*
+          path: runs
+          merge-multiple: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Grade
+        run: |
+          golive run golive.yml --agent agent:claude_replay --out reports/claude || true
+          golive run golive.yml --agent agent:claude_no_sim --runs 1 --out reports/claude_no_sim || true
+          golive run golive.yml --agent agent:rules_agent --out reports/rules || true
+      - name: Commit the recorded runs
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add runs reports
+          git commit -m "Record Claude runs" || echo "nothing to commit"
+          git push
