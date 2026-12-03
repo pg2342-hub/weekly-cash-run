@@ -3,7 +3,7 @@
     ANTHROPIC_API_KEY=... python scripts/record_claude.py --run 1
     ANTHROPIC_API_KEY=... python scripts/record_claude.py --run 1 --no-sim   # comparison: no simulator
 
-Writes runs/claude/run_<k>.jsonl (or runs/claude_no_sim/run_1.jsonl): the plan and usage for each
+Writes runs/claude/run_<k>.jsonl (or runs/claude_no_sim/run_1.jsonl), one fresh file per run: the plan and usage for each
 week. CI replays these through the same guardrails and checks, so the gate needs no API key.
 """
 
