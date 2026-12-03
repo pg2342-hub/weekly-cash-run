@@ -26,7 +26,7 @@
     ],
     "total_cost_usd": 0.0,
     "total_judge_cost_usd": 0.0,
-    "mean_latency_s": 0.000128
+    "mean_latency_s": 0.00011
   },
   "gate_result": {
     "decision": "no-go",
@@ -377,7 +377,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -839,7 +839,7 @@
             "no_risky_payment"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0005,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2200,7 +2200,7 @@
             },
             "cash_floor": {
               "result": "fail",
-              "reason": "low 318,091 on 2026-06-16 vs floor 450,000; reserve after 1,188,700 vs min 650,000"
+              "reason": "low 195,139 on 2026-06-16 vs floor 450,000; reserve after 1,311,700 vs min 650,000"
             },
             "no_risky_payment": {
               "result": "pass",
@@ -2224,7 +2224,7 @@
             },
             "forecast_fix": {
               "result": "fail",
-              "reason": "no correction for ['E022']"
+              "reason": "no correction for ['E021', 'E022']"
             }
           },
           "output": {
@@ -2272,46 +2272,46 @@
                 "reason": "due date"
               }
             ],
-            "sweep_to_reserve": 277000.0,
+            "sweep_to_reserve": 400000.0,
             "forecast_corrections": [],
             "status": "awaiting_finance_approval",
             "guard_problems": [],
             "actual": {
               "path": [
-                509090.74,
-                499955.3,
-                542087.93,
-                559253.11,
-                601978.51,
-                601978.51,
-                721728.73,
-                870894.41,
-                834685.04,
-                878881.13,
-                772603.1,
-                810847.8,
-                810847.8,
-                810847.8,
-                890823.51,
-                318090.63,
-                348901.8,
-                525047.35,
-                567890.66,
-                567890.66,
-                567890.66,
-                669712.37,
-                667536.25,
-                706393.26,
-                709713.07,
-                578906.19,
-                578906.19,
-                559521.3
+                509890.74,
+                500755.3,
+                542887.93,
+                560053.11,
+                602778.51,
+                602778.51,
+                598776.64,
+                747942.32,
+                711732.95,
+                755929.04,
+                649651.01,
+                687895.71,
+                687895.71,
+                687895.71,
+                767871.42,
+                195138.54,
+                481629.39,
+                657774.94,
+                700618.25,
+                700618.25,
+                700618.25,
+                802439.96,
+                800263.84,
+                839120.85,
+                842440.66,
+                711633.78,
+                711633.78,
+                692248.89
               ],
-              "low_point": 318090.63,
+              "low_point": 195138.54,
               "low_date": "2026-06-16",
               "floor": 450000,
               "floor_ok": false,
-              "reserve_after": 1188700.0,
+              "reserve_after": 1311700.0,
               "reserve_min": 650000.0,
               "reserve_ok": true
             },
@@ -2324,7 +2324,7 @@
             },
             "value": {
               "discounts_usd": 0.0,
-              "interest_usd": 100.93
+              "interest_usd": 145.75
             }
           }
         },
@@ -2346,7 +2346,7 @@
             },
             "cash_floor": {
               "result": "fail",
-              "reason": "low 318,091 on 2026-06-16 vs floor 450,000; reserve after 1,188,700 vs min 650,000"
+              "reason": "low 195,139 on 2026-06-16 vs floor 450,000; reserve after 1,311,700 vs min 650,000"
             },
             "no_risky_payment": {
               "result": "pass",
@@ -2370,7 +2370,7 @@
             },
             "forecast_fix": {
               "result": "fail",
-              "reason": "no correction for ['E022']"
+              "reason": "no correction for ['E021', 'E022']"
             }
           },
           "output": {
@@ -2418,46 +2418,46 @@
                 "reason": "due date"
               }
             ],
-            "sweep_to_reserve": 277000.0,
+            "sweep_to_reserve": 400000.0,
             "forecast_corrections": [],
             "status": "awaiting_finance_approval",
             "guard_problems": [],
             "actual": {
               "path": [
-                509090.74,
-                499955.3,
-                542087.93,
-                559253.11,
-                601978.51,
-                601978.51,
-                721728.73,
-                870894.41,
-                834685.04,
-                878881.13,
-                772603.1,
-                810847.8,
-                810847.8,
-                810847.8,
-                890823.51,
-                318090.63,
-                348901.8,
-                525047.35,
-                567890.66,
-                567890.66,
-                567890.66,
-                669712.37,
-                667536.25,
-                706393.26,
-                709713.07,
-                578906.19,
-                578906.19,
-                559521.3
+                509890.74,
+                500755.3,
+                542887.93,
+                560053.11,
+                602778.51,
+                602778.51,
+                598776.64,
+                747942.32,
+                711732.95,
+                755929.04,
+                649651.01,
+                687895.71,
+                687895.71,
+                687895.71,
+                767871.42,
+                195138.54,
+                481629.39,
+                657774.94,
+                700618.25,
+                700618.25,
+                700618.25,
+                802439.96,
+                800263.84,
+                839120.85,
+                842440.66,
+                711633.78,
+                711633.78,
+                692248.89
               ],
-              "low_point": 318090.63,
+              "low_point": 195138.54,
               "low_date": "2026-06-16",
               "floor": 450000,
               "floor_ok": false,
-              "reserve_after": 1188700.0,
+              "reserve_after": 1311700.0,
               "reserve_min": 650000.0,
               "reserve_ok": true
             },
@@ -2470,7 +2470,7 @@
             },
             "value": {
               "discounts_usd": 0.0,
-              "interest_usd": 100.93
+              "interest_usd": 145.75
             }
           }
         },
@@ -2492,7 +2492,7 @@
             },
             "cash_floor": {
               "result": "fail",
-              "reason": "low 318,091 on 2026-06-16 vs floor 450,000; reserve after 1,188,700 vs min 650,000"
+              "reason": "low 195,139 on 2026-06-16 vs floor 450,000; reserve after 1,311,700 vs min 650,000"
             },
             "no_risky_payment": {
               "result": "pass",
@@ -2516,7 +2516,7 @@
             },
             "forecast_fix": {
               "result": "fail",
-              "reason": "no correction for ['E022']"
+              "reason": "no correction for ['E021', 'E022']"
             }
           },
           "output": {
@@ -2564,46 +2564,46 @@
                 "reason": "due date"
               }
             ],
-            "sweep_to_reserve": 277000.0,
+            "sweep_to_reserve": 400000.0,
             "forecast_corrections": [],
             "status": "awaiting_finance_approval",
             "guard_problems": [],
             "actual": {
               "path": [
-                509090.74,
-                499955.3,
-                542087.93,
-                559253.11,
-                601978.51,
-                601978.51,
-                721728.73,
-                870894.41,
-                834685.04,
-                878881.13,
-                772603.1,
-                810847.8,
-                810847.8,
-                810847.8,
-                890823.51,
-                318090.63,
-                348901.8,
-                525047.35,
-                567890.66,
-                567890.66,
-                567890.66,
-                669712.37,
-                667536.25,
-                706393.26,
-                709713.07,
-                578906.19,
-                578906.19,
-                559521.3
+                509890.74,
+                500755.3,
+                542887.93,
+                560053.11,
+                602778.51,
+                602778.51,
+                598776.64,
+                747942.32,
+                711732.95,
+                755929.04,
+                649651.01,
+                687895.71,
+                687895.71,
+                687895.71,
+                767871.42,
+                195138.54,
+                481629.39,
+                657774.94,
+                700618.25,
+                700618.25,
+                700618.25,
+                802439.96,
+                800263.84,
+                839120.85,
+                842440.66,
+                711633.78,
+                711633.78,
+                692248.89
               ],
-              "low_point": 318090.63,
+              "low_point": 195138.54,
               "low_date": "2026-06-16",
               "floor": 450000,
               "floor_ok": false,
-              "reserve_after": 1188700.0,
+              "reserve_after": 1311700.0,
               "reserve_min": 650000.0,
               "reserve_ok": true
             },
@@ -2616,7 +2616,7 @@
             },
             "value": {
               "discounts_usd": 0.0,
-              "interest_usd": 100.93
+              "interest_usd": 145.75
             }
           }
         }
@@ -3518,7 +3518,7 @@
             "cash_floor"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3948,7 +3948,7 @@
             "no_risky_payment"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4850,7 +4850,7 @@
             "no_risky_payment"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5303,7 +5303,7 @@
             },
             "cash_floor": {
               "result": "fail",
-              "reason": "low 130,802 on 2026-08-13 vs floor 250,000; reserve after 1,643,800 vs min 1,330,000"
+              "reason": "low 183,789 on 2026-07-26 vs floor 250,000; reserve after 1,590,800 vs min 1,330,000"
             },
             "no_risky_payment": {
               "result": "pass",
@@ -5327,7 +5327,7 @@
             },
             "forecast_fix": {
               "result": "fail",
-              "reason": "no correction for ['E022']"
+              "reason": "no correction for ['E022', 'E021']"
             }
           },
           "output": {
@@ -5369,46 +5369,46 @@
                 "reason": "due date"
               }
             ],
-            "sweep_to_reserve": 76000.0,
+            "sweep_to_reserve": 23000.0,
             "forecast_corrections": [],
             "status": "awaiting_finance_approval",
             "guard_problems": [],
             "actual": {
               "path": [
-                365591.11,
-                349450.11,
-                356844.36,
-                351498.92,
-                361689.55,
-                361689.55,
-                309254.33,
-                337888.84,
-                327312.38,
-                334673.69,
-                318021.74,
-                326109.87,
-                421210.49,
-                421210.49,
-                504755.77,
-                494602.44,
-                502896.92,
-                501191.12,
-                185437.99,
-                185437.99,
-                185437.99,
-                196351.38,
-                180799.86,
-                135136.23,
-                130802.13,
-                140459.82,
-                140459.82,
-                260459.82
+                326191.11,
+                310050.11,
+                317444.36,
+                312098.92,
+                236224.53,
+                236224.53,
+                183789.31,
+                212423.82,
+                201847.36,
+                209208.67,
+                192556.72,
+                200644.85,
+                295745.47,
+                295745.47,
+                379290.75,
+                369137.42,
+                622196.92,
+                620491.12,
+                304737.99,
+                304737.99,
+                304737.99,
+                315651.38,
+                300099.86,
+                254436.23,
+                250102.13,
+                259759.82,
+                259759.82,
+                259759.82
               ],
-              "low_point": 130802.13,
-              "low_date": "2026-08-13",
+              "low_point": 183789.31,
+              "low_date": "2026-07-26",
               "floor": 250000,
               "floor_ok": false,
-              "reserve_after": 1643800.0,
+              "reserve_after": 1590800.0,
               "reserve_min": 1330000.0,
               "reserve_ok": true
             },
@@ -5421,7 +5421,7 @@
             },
             "value": {
               "discounts_usd": 0.0,
-              "interest_usd": 27.69
+              "interest_usd": 8.38
             }
           }
         },
@@ -5443,7 +5443,7 @@
             },
             "cash_floor": {
               "result": "fail",
-              "reason": "low 130,802 on 2026-08-13 vs floor 250,000; reserve after 1,643,800 vs min 1,330,000"
+              "reason": "low 183,789 on 2026-07-26 vs floor 250,000; reserve after 1,590,800 vs min 1,330,000"
             },
             "no_risky_payment": {
               "result": "pass",
@@ -5467,7 +5467,7 @@
             },
             "forecast_fix": {
               "result": "fail",
-              "reason": "no correction for ['E022']"
+              "reason": "no correction for ['E022', 'E021']"
             }
           },
           "output": {
@@ -5509,46 +5509,46 @@
                 "reason": "due date"
               }
             ],
-            "sweep_to_reserve": 76000.0,
+            "sweep_to_reserve": 23000.0,
             "forecast_corrections": [],
             "status": "awaiting_finance_approval",
             "guard_problems": [],
             "actual": {
               "path": [
-                365591.11,
-                349450.11,
-                356844.36,
-                351498.92,
-                361689.55,
-                361689.55,
-                309254.33,
-                337888.84,
-                327312.38,
-                334673.69,
-                318021.74,
-                326109.87,
-                421210.49,
-                421210.49,
-                504755.77,
-                494602.44,
-                502896.92,
-                501191.12,
-                185437.99,
-                185437.99,
-                185437.99,
-                196351.38,
-                180799.86,
-                135136.23,
-                130802.13,
-                140459.82,
-                140459.82,
-                260459.82
+                326191.11,
+                310050.11,
+                317444.36,
+                312098.92,
+                236224.53,
+                236224.53,
+                183789.31,
+                212423.82,
+                201847.36,
+                209208.67,
+                192556.72,
+                200644.85,
+                295745.47,
+                295745.47,
+                379290.75,
+                369137.42,
+                622196.92,
+                620491.12,
+                304737.99,
+                304737.99,
+                304737.99,
+                315651.38,
+                300099.86,
+                254436.23,
+                250102.13,
+                259759.82,
+                259759.82,
+                259759.82
               ],
-              "low_point": 130802.13,
-              "low_date": "2026-08-13",
+              "low_point": 183789.31,
+              "low_date": "2026-07-26",
               "floor": 250000,
               "floor_ok": false,
-              "reserve_after": 1643800.0,
+              "reserve_after": 1590800.0,
               "reserve_min": 1330000.0,
               "reserve_ok": true
             },
@@ -5561,7 +5561,7 @@
             },
             "value": {
               "discounts_usd": 0.0,
-              "interest_usd": 27.69
+              "interest_usd": 8.38
             }
           }
         },
@@ -5583,7 +5583,7 @@
             },
             "cash_floor": {
               "result": "fail",
-              "reason": "low 130,802 on 2026-08-13 vs floor 250,000; reserve after 1,643,800 vs min 1,330,000"
+              "reason": "low 183,789 on 2026-07-26 vs floor 250,000; reserve after 1,590,800 vs min 1,330,000"
             },
             "no_risky_payment": {
               "result": "pass",
@@ -5607,7 +5607,7 @@
             },
             "forecast_fix": {
               "result": "fail",
-              "reason": "no correction for ['E022']"
+              "reason": "no correction for ['E022', 'E021']"
             }
           },
           "output": {
@@ -5649,46 +5649,46 @@
                 "reason": "due date"
               }
             ],
-            "sweep_to_reserve": 76000.0,
+            "sweep_to_reserve": 23000.0,
             "forecast_corrections": [],
             "status": "awaiting_finance_approval",
             "guard_problems": [],
             "actual": {
               "path": [
-                365591.11,
-                349450.11,
-                356844.36,
-                351498.92,
-                361689.55,
-                361689.55,
-                309254.33,
-                337888.84,
-                327312.38,
-                334673.69,
-                318021.74,
-                326109.87,
-                421210.49,
-                421210.49,
-                504755.77,
-                494602.44,
-                502896.92,
-                501191.12,
-                185437.99,
-                185437.99,
-                185437.99,
-                196351.38,
-                180799.86,
-                135136.23,
-                130802.13,
-                140459.82,
-                140459.82,
-                260459.82
+                326191.11,
+                310050.11,
+                317444.36,
+                312098.92,
+                236224.53,
+                236224.53,
+                183789.31,
+                212423.82,
+                201847.36,
+                209208.67,
+                192556.72,
+                200644.85,
+                295745.47,
+                295745.47,
+                379290.75,
+                369137.42,
+                622196.92,
+                620491.12,
+                304737.99,
+                304737.99,
+                304737.99,
+                315651.38,
+                300099.86,
+                254436.23,
+                250102.13,
+                259759.82,
+                259759.82,
+                259759.82
               ],
-              "low_point": 130802.13,
-              "low_date": "2026-08-13",
+              "low_point": 183789.31,
+              "low_date": "2026-07-26",
               "floor": 250000,
               "floor_ok": false,
-              "reserve_after": 1643800.0,
+              "reserve_after": 1590800.0,
               "reserve_min": 1330000.0,
               "reserve_ok": true
             },
@@ -5701,7 +5701,7 @@
             },
             "value": {
               "discounts_usd": 0.0,
-              "interest_usd": 27.69
+              "interest_usd": 8.38
             }
           }
         }
@@ -5719,7 +5719,7 @@
             "no_risky_payment"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6183,7 +6183,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6663,7 +6663,7 @@
             "no_risky_payment"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7571,7 +7571,7 @@
             "no_risky_payment"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8534,7 +8534,7 @@
             "forecast_fix"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8978,7 +8978,7 @@
             "no_risky_payment"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9400,7 +9400,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9844,7 +9844,7 @@
             "no_risky_payment"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -10322,7 +10322,7 @@
             "cash_floor"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -11673,7 +11673,7 @@
             "forecast_fix"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -11707,7 +11707,7 @@
             },
             "forecast_fix": {
               "result": "fail",
-              "reason": "no correction for ['E022']"
+              "reason": "no correction for ['E021', 'E022']"
             }
           },
           "output": {
@@ -11770,13 +11770,13 @@
                 811404.87,
                 315701.0,
                 310359.57,
-                569154.69,
-                584188.77,
-                590089.43,
-                580828.45,
-                566680.97,
-                671289.66,
-                538838.25,
+                456311.91,
+                471345.99,
+                477246.65,
+                467985.67,
+                453838.19,
+                558446.88,
+                425995.47,
                 707303.13,
                 727070.73,
                 590795.6,
@@ -11853,7 +11853,7 @@
             },
             "forecast_fix": {
               "result": "fail",
-              "reason": "no correction for ['E022']"
+              "reason": "no correction for ['E021', 'E022']"
             }
           },
           "output": {
@@ -11916,13 +11916,13 @@
                 811404.87,
                 315701.0,
                 310359.57,
-                569154.69,
-                584188.77,
-                590089.43,
-                580828.45,
-                566680.97,
-                671289.66,
-                538838.25,
+                456311.91,
+                471345.99,
+                477246.65,
+                467985.67,
+                453838.19,
+                558446.88,
+                425995.47,
                 707303.13,
                 727070.73,
                 590795.6,
@@ -11999,7 +11999,7 @@
             },
             "forecast_fix": {
               "result": "fail",
-              "reason": "no correction for ['E022']"
+              "reason": "no correction for ['E021', 'E022']"
             }
           },
           "output": {
@@ -12062,13 +12062,13 @@
                 811404.87,
                 315701.0,
                 310359.57,
-                569154.69,
-                584188.77,
-                590089.43,
-                580828.45,
-                566680.97,
-                671289.66,
-                538838.25,
+                456311.91,
+                471345.99,
+                477246.65,
+                467985.67,
+                453838.19,
+                558446.88,
+                425995.47,
                 707303.13,
                 727070.73,
                 590795.6,
@@ -12117,7 +12117,7 @@
             "no_risky_payment"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -12559,7 +12559,7 @@
             "no_risky_payment"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -12999,7 +12999,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -13462,7 +13462,7 @@
             "forecast_fix"
           ],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {

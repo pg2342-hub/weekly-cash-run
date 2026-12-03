@@ -35,7 +35,12 @@
  "forecast_corrections": [
   {
    "event_id": "E022",
-   "new_date": "2026-08-16",
+   "new_date": "2026-08-05",
+   "reason": "delay in the week's notes"
+  },
+  {
+   "event_id": "E021",
+   "new_date": "2026-08-05",
    "reason": "delay in the week's notes"
   }
  ]

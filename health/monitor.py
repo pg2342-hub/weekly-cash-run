@@ -19,6 +19,7 @@ DRIFT_BIAS = 0.12       # mean signed error of the last 6 weeks (forecast minus 
 DRIFT_MIN_WEEKS = 3     # at least this many of the last 6 weeks must miss in the same direction
 STALE_HOURS = 48
 LAPSED_RUNS = 2         # consecutive unapproved Monday runs
+FEED_NAME = {"bank": "the bank", "shopify": "Shopify", "amazon": "Amazon", "accounting": "QuickBooks", "bill_pay": "bill pay"}
 IDLE_WEEKS = 4.5        # operating cash above floor, in weeks of outflow
 
 
@@ -38,7 +39,7 @@ def check(b: dict) -> dict:
 
     stale = {f: h for f, h in b["feed_hours_since_sync"].items() if h is not None and h > STALE_HOURS}
     if stale:
-        names = ", ".join(f"{f} ({h / 24:.0f} days)" for f, h in stale.items())
+        names = ", ".join(f"{FEED_NAME[f]} ({h / 24:.0f} days)" for f, h in stale.items())
         flags.append({"kind": "feed_stale", "severity": "high", "why": f"No sync from {names}. Forecast is running on old data."})
 
     under = [p for p in b["projected_lows"] if p["low_point"] < b["floor"]]

@@ -129,7 +129,8 @@
    "date": "2026-11-04",
    "amount": 112842.78,
    "label": "Amazon disbursement",
-   "source": "amazon"
+   "source": "amazon",
+   "actual_date": "2026-11-11"
   },
   {
    "id": "E023",

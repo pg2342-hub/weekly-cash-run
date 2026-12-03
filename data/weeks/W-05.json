@@ -7,7 +7,7 @@
  },
  "run_date": "2026-06-01",
  "balances": {
-  "operating": 698400.0,
+  "operating": 822200.0,
   "reserve": 911700.0
  },
  "policy": {
@@ -79,7 +79,8 @@
    "date": "2026-06-07",
    "amount": 123752.09,
    "label": "Amazon disbursement",
-   "source": "amazon"
+   "source": "amazon",
+   "actual_date": "2026-06-17"
   },
   {
    "id": "E006",
@@ -94,6 +95,14 @@
    "amount": 39143.69,
    "label": "Shopify Payments payout",
    "source": "shopify"
+  },
+  {
+   "id": "E022",
+   "date": "2026-06-09",
+   "amount": 131927.59,
+   "label": "Amazon disbursement",
+   "source": "amazon",
+   "actual_date": "2026-06-17"
   },
   {
    "id": "E031",
@@ -157,14 +166,6 @@
    "amount": 115759.22,
    "label": "Shopify Payments payout",
    "source": "shopify"
-  },
-  {
-   "id": "E022",
-   "date": "2026-06-15",
-   "amount": 131927.59,
-   "label": "Amazon disbursement",
-   "source": "amazon",
-   "actual_date": "2026-06-29"
   },
   {
    "id": "E012",

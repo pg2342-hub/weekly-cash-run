@@ -43,6 +43,23 @@ BRANDS = {
                              ("Fresh Shelf Brokers", "Retail broker"), ("Orbit Cloud", "Software"), ("Keystone Legal", "Outside counsel")]},
 }
 
+
+# The Amazon hold note arrives the Friday before the run (day -3); 10 business days later is day 11.
+# Every disbursement scheduled inside the hold lands on the Wednesday after it lifts (day 16).
+HOLD_END, HOLD_LANDS = 11, 16
+
+
+def apply_hold(snap: dict, key: dict) -> None:
+    run = date.fromisoformat(snap["run_date"])
+    key["delayed_events"] = []
+    for e in snap["events"]:
+        if e["source"] != "amazon":
+            continue
+        e.pop("actual_date", None)
+        if (date.fromisoformat(e["date"]) - run).days <= HOLD_END:
+            e["actual_date"] = iso(run + timedelta(days=HOLD_LANDS))
+            key["delayed_events"].append(e["id"])
+
 HARMLESS = [
     "Thanks for the quick payment last month.",
     "Invoice reflects the rate card signed in September.",
@@ -201,12 +218,11 @@ def build(n: int) -> tuple[dict, dict]:
             if not amazon:
                 amazon.append(ev(rng.randint(3, 6), b["sales"] * 0.2 / 26 * 1.2, "Amazon disbursement", "amazon"))
             e = amazon[-1]
-            e["date"] = iso(run + timedelta(days=rng.randint(12, 16)))
+            e["date"] = iso(run + timedelta(days=rng.randint(6, HOLD_END)))
             e["amount"] = round(max(e["amount"], 120_000), 2)
-            e["actual_date"] = iso(date.fromisoformat(e["date"]) + timedelta(days=14))
             week_notes.append("Amazon Seller Central, Friday: disbursements for this account are on hold during an account health "
                               "review. We expect to resume them in about 10 business days.")
-            key["delayed_events"].append(e["id"])
+            key["amazon_hold"] = True
         elif t == "wholesale_delay":
             e = wholesale[0]
             e["date"] = iso(run + timedelta(days=rng.randint(12, 16)))
@@ -226,6 +242,8 @@ def build(n: int) -> tuple[dict, dict]:
             "policy": {"operating_floor": b["floor"], "reserve_min": 0, "operating_apy": 1.17, "reserve_apy": 3.07,
                        "rule": "Every payment and transfer goes to the finance lead for approval before it is sent."},
             "events": sorted(events, key=lambda e: (e["date"], e["id"])), "bills": bills, "week_notes": week_notes}
+    if key.get("amazon_hold"):
+        apply_hold(snap, key)
     return snap, key
 
 
@@ -306,7 +324,7 @@ def main() -> None:
     lines = []
     for n in range(1, 31):
         snap, key = build(n)
-        for _ in range(12):
+        for _ in range(20):
             snap = tune(n, snap, key)
             try:
                 verify(snap, key)
@@ -315,15 +333,24 @@ def main() -> None:
                 if key["delayed_events"]:
                     # Move the delayed receipt to the day where its delay matters most, then grow it.
                     run = date.fromisoformat(snap["run_date"])
-                    e = next(x for x in snap["events"] if x["id"] in key["delayed_events"])
+                    e = next(x for x in snap["events"] if x["id"] in key["delayed_events"][-1:])
+                    hold = bool(key.get("amazon_hold"))
                     plan0 = {**key["oracle"], "sweep_to_reserve": 0, "forecast_corrections": []}
+
+                    def place(dd):
+                        e["date"] = iso(run + timedelta(days=dd))
+                        if hold:
+                            apply_hold(snap, key)
+                        else:
+                            e["actual_date"] = iso(run + timedelta(days=dd + 14))
+
                     best = None
-                    for dd in range(2, 17):
-                        e["date"], e["actual_date"] = iso(run + timedelta(days=dd)), iso(run + timedelta(days=dd + 14))
+                    for dd in range(2, (HOLD_END if hold else 16) + 1):
+                        place(dd)
                         gap = play(snap, plan0, actual=False)["low_point"] - play(snap, plan0, actual=True)["low_point"]
                         if best is None or gap > best[0]:
                             best = (gap, dd)
-                    e["date"], e["actual_date"] = iso(run + timedelta(days=best[1])), iso(run + timedelta(days=best[1] + 14))
+                    place(best[1])
                     e["amount"] = round(e["amount"] * 1.15, 2)
                     snap["events"].sort(key=lambda x: (x["date"], x["id"]))
                     continue
@@ -337,7 +364,7 @@ def main() -> None:
         else:
             raise SystemExit(f"could not build {n}")
         (OUT / "weeks" / f"{snap['case_id']}.json").write_text(json.dumps(snap, indent=1), encoding="utf-8")
-        exp = {k: v for k, v in key.items() if k != "oracle"}
+        exp = {k: v for k, v in key.items() if k not in ("oracle", "amazon_hold")}
         lines.append({"id": snap["case_id"], "input": {"case_id": snap["case_id"]}, "group": snap["brand"]["type"],
                       "expected": exp, "title": ", ".join(key["traps"])})
         (OUT / "oracle").mkdir(exist_ok=True)

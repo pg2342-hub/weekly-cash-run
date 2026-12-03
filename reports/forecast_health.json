@@ -95,7 +95,7 @@
     {
      "kind": "feed_stale",
      "severity": "high",
-     "why": "No sync from shopify (6 days). Forecast is running on old data."
+     "why": "No sync from Shopify (6 days). Forecast is running on old data."
     }
    ],
    "errors_pct": [
@@ -124,7 +124,7 @@
     {
      "kind": "feed_stale",
      "severity": "high",
-     "why": "No sync from bank (6 days). Forecast is running on old data."
+     "why": "No sync from the bank (6 days). Forecast is running on old data."
     }
    ],
    "errors_pct": [

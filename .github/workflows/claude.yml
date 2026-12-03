@@ -6,6 +6,7 @@ on:
     paths:
       - cashrun/agent.py
       - scripts/record_claude.py
+      - data/weeks/**
 permissions:
   contents: write
 jobs:

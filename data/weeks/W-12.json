@@ -7,7 +7,7 @@
  },
  "run_date": "2026-07-20",
  "balances": {
-  "operating": 418100.0,
+  "operating": 325700.0,
   "reserve": 1567800.0
  },
  "policy": {
@@ -47,6 +47,14 @@
    "source": "shopify"
   },
   {
+   "id": "E022",
+   "date": "2026-07-22",
+   "amount": 158700.0,
+   "label": "Amazon disbursement",
+   "source": "amazon",
+   "actual_date": "2026-08-05"
+  },
+  {
    "id": "E004",
    "date": "2026-07-23",
    "amount": 6796.71,
@@ -72,7 +80,8 @@
    "date": "2026-07-24",
    "amount": 86065.02,
    "label": "Amazon disbursement",
-   "source": "amazon"
+   "source": "amazon",
+   "actual_date": "2026-08-05"
   },
   {
    "id": "E025",
@@ -143,14 +152,6 @@
    "amount": -18000,
    "label": "Rent",
    "source": "lease"
-  },
-  {
-   "id": "E022",
-   "date": "2026-08-02",
-   "amount": 120000,
-   "label": "Amazon disbursement",
-   "source": "amazon",
-   "actual_date": "2026-08-16"
   },
   {
    "id": "E011",
