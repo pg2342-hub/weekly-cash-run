@@ -1,0 +1,2445 @@
+{
+ "as_of": "2026-11-30",
+ "brands": [
+  {
+   "id": "B-01",
+   "name": "Fernway Home",
+   "category": "Furniture",
+   "annual_sales": 22000000,
+   "weekly_outflow": 393600.0,
+   "floor": 650000.0,
+   "operating_balance": 1182500.0,
+   "history": [
+    {
+     "week": "2026-09-07",
+     "forecast_net": -82000.0,
+     "actual_net": -85900.0
+    },
+    {
+     "week": "2026-09-14",
+     "forecast_net": 36000.0,
+     "actual_net": 37100.0
+    },
+    {
+     "week": "2026-09-21",
+     "forecast_net": -45200.0,
+     "actual_net": -32000.0
+    },
+    {
+     "week": "2026-09-28",
+     "forecast_net": -46900.0,
+     "actual_net": -47600.0
+    },
+    {
+     "week": "2026-10-05",
+     "forecast_net": -35400.0,
+     "actual_net": -25600.0
+    },
+    {
+     "week": "2026-10-12",
+     "forecast_net": -18500.0,
+     "actual_net": -19700.0
+    },
+    {
+     "week": "2026-10-19",
+     "forecast_net": 77900.0,
+     "actual_net": 80800.0
+    },
+    {
+     "week": "2026-10-26",
+     "forecast_net": -102900.0,
+     "actual_net": -108900.0
+    },
+    {
+     "week": "2026-11-02",
+     "forecast_net": -111300.0,
+     "actual_net": -128000.0
+    },
+    {
+     "week": "2026-11-09",
+     "forecast_net": 137100.0,
+     "actual_net": 132700.0
+    },
+    {
+     "week": "2026-11-16",
+     "forecast_net": -121200.0,
+     "actual_net": -126900.0
+    },
+    {
+     "week": "2026-11-23",
+     "forecast_net": 175600.0,
+     "actual_net": 190700.0
+    }
+   ],
+   "feed_hours_since_sync": {
+    "bank": 4.3,
+    "shopify": 14.3,
+    "amazon": 3.1,
+    "accounting": 4.0,
+    "bill_pay": 2.8
+   },
+   "cash_runs": [
+    {
+     "week": "2026-10-26",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-02",
+     "status": "approved_late"
+    },
+    {
+     "week": "2026-11-09",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-16",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-23",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-30",
+     "status": "approved"
+    }
+   ],
+   "projected_lows": [
+    {
+     "week": "2026-11-30",
+     "low_point": 1041500.0
+    },
+    {
+     "week": "2026-12-07",
+     "low_point": 977700.0
+    },
+    {
+     "week": "2026-12-14",
+     "low_point": 1061400.0
+    },
+    {
+     "week": "2026-12-21",
+     "low_point": 924900.0
+    }
+   ]
+  },
+  {
+   "id": "B-02",
+   "name": "Larkspur Apparel",
+   "category": "Apparel",
+   "annual_sales": 6000000,
+   "weekly_outflow": 108600.0,
+   "floor": 190000.0,
+   "operating_balance": 401200.0,
+   "history": [
+    {
+     "week": "2026-09-07",
+     "forecast_net": -19300.0,
+     "actual_net": -17900.0
+    },
+    {
+     "week": "2026-09-14",
+     "forecast_net": 22600.0,
+     "actual_net": 16700.0
+    },
+    {
+     "week": "2026-09-21",
+     "forecast_net": -33900.0,
+     "actual_net": -31000.0
+    },
+    {
+     "week": "2026-09-28",
+     "forecast_net": -300.0,
+     "actual_net": 2500.0
+    },
+    {
+     "week": "2026-10-05",
+     "forecast_net": 2800.0,
+     "actual_net": 3500.0
+    },
+    {
+     "week": "2026-10-12",
+     "forecast_net": 28500.0,
+     "actual_net": 30800.0
+    },
+    {
+     "week": "2026-10-19",
+     "forecast_net": -30100.0,
+     "actual_net": -30400.0
+    },
+    {
+     "week": "2026-10-26",
+     "forecast_net": -41600.0,
+     "actual_net": -34900.0
+    },
+    {
+     "week": "2026-11-02",
+     "forecast_net": 22900.0,
+     "actual_net": 26800.0
+    },
+    {
+     "week": "2026-11-09",
+     "forecast_net": -10100.0,
+     "actual_net": -8500.0
+    },
+    {
+     "week": "2026-11-16",
+     "forecast_net": -9100.0,
+     "actual_net": -8300.0
+    },
+    {
+     "week": "2026-11-23",
+     "forecast_net": 20600.0,
+     "actual_net": 24400.0
+    }
+   ],
+   "feed_hours_since_sync": {
+    "bank": 2.9,
+    "shopify": 17.8,
+    "amazon": 9.3,
+    "accounting": 18.3,
+    "bill_pay": 11.3
+   },
+   "cash_runs": [
+    {
+     "week": "2026-10-26",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-02",
+     "status": "approved_late"
+    },
+    {
+     "week": "2026-11-09",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-16",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-23",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-30",
+     "status": "approved"
+    }
+   ],
+   "projected_lows": [
+    {
+     "week": "2026-11-30",
+     "low_point": 361700.0
+    },
+    {
+     "week": "2026-12-07",
+     "low_point": 339000.0
+    },
+    {
+     "week": "2026-12-14",
+     "low_point": 330800.0
+    },
+    {
+     "week": "2026-12-21",
+     "low_point": 344800.0
+    }
+   ]
+  },
+  {
+   "id": "B-03",
+   "name": "Tidepool Sparkling",
+   "category": "Beverage",
+   "annual_sales": 22000000,
+   "weekly_outflow": 405300.0,
+   "floor": 680000.0,
+   "operating_balance": 1197700.0,
+   "history": [
+    {
+     "week": "2026-09-07",
+     "forecast_net": 82800.0,
+     "actual_net": 67400.0
+    },
+    {
+     "week": "2026-09-14",
+     "forecast_net": 231000.0,
+     "actual_net": 201400.0
+    },
+    {
+     "week": "2026-09-21",
+     "forecast_net": -55000.0,
+     "actual_net": -54200.0
+    },
+    {
+     "week": "2026-09-28",
+     "forecast_net": 20800.0,
+     "actual_net": 20900.0
+    },
+    {
+     "week": "2026-10-05",
+     "forecast_net": 95200.0,
+     "actual_net": 91600.0
+    },
+    {
+     "week": "2026-10-12",
+     "forecast_net": 81800.0,
+     "actual_net": 66200.0
+    },
+    {
+     "week": "2026-10-19",
+     "forecast_net": 84100.0,
+     "actual_net": -46300.0
+    },
+    {
+     "week": "2026-10-26",
+     "forecast_net": 116700.0,
+     "actual_net": -17600.0
+    },
+    {
+     "week": "2026-11-02",
+     "forecast_net": 199100.0,
+     "actual_net": 75500.0
+    },
+    {
+     "week": "2026-11-09",
+     "forecast_net": 89300.0,
+     "actual_net": -36800.0
+    },
+    {
+     "week": "2026-11-16",
+     "forecast_net": 163300.0,
+     "actual_net": 69400.0
+    },
+    {
+     "week": "2026-11-23",
+     "forecast_net": 189200.0,
+     "actual_net": 57400.0
+    }
+   ],
+   "feed_hours_since_sync": {
+    "bank": 19.3,
+    "shopify": 12.4,
+    "amazon": 2.3,
+    "accounting": 10.4,
+    "bill_pay": 11.0
+   },
+   "cash_runs": [
+    {
+     "week": "2026-10-26",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-02",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-09",
+     "status": "approved_late"
+    },
+    {
+     "week": "2026-11-16",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-23",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-30",
+     "status": "approved"
+    }
+   ],
+   "projected_lows": [
+    {
+     "week": "2026-11-30",
+     "low_point": 1070400.0
+    },
+    {
+     "week": "2026-12-07",
+     "low_point": 1049800.0
+    },
+    {
+     "week": "2026-12-14",
+     "low_point": 997700.0
+    },
+    {
+     "week": "2026-12-21",
+     "low_point": 1006000.0
+    }
+   ]
+  },
+  {
+   "id": "B-04",
+   "name": "Copperline Cookware",
+   "category": "Kitchen",
+   "annual_sales": 27000000,
+   "weekly_outflow": 476200.0,
+   "floor": 830000.0,
+   "operating_balance": 1526800.0,
+   "history": [
+    {
+     "week": "2026-09-07",
+     "forecast_net": -89300.0,
+     "actual_net": -84600.0
+    },
+    {
+     "week": "2026-09-14",
+     "forecast_net": -18400.0,
+     "actual_net": -11800.0
+    },
+    {
+     "week": "2026-09-21",
+     "forecast_net": -101600.0,
+     "actual_net": -101300.0
+    },
+    {
+     "week": "2026-09-28",
+     "forecast_net": 115300.0,
+     "actual_net": 138700.0
+    },
+    {
+     "week": "2026-10-05",
+     "forecast_net": -99800.0,
+     "actual_net": -88800.0
+    },
+    {
+     "week": "2026-10-12",
+     "forecast_net": -88900.0,
+     "actual_net": -63200.0
+    },
+    {
+     "week": "2026-10-19",
+     "forecast_net": -103200.0,
+     "actual_net": -80600.0
+    },
+    {
+     "week": "2026-10-26",
+     "forecast_net": -76900.0,
+     "actual_net": -72000.0
+    },
+    {
+     "week": "2026-11-02",
+     "forecast_net": -65600.0,
+     "actual_net": -43400.0
+    },
+    {
+     "week": "2026-11-09",
+     "forecast_net": 63500.0,
+     "actual_net": 50000.0
+    },
+    {
+     "week": "2026-11-16",
+     "forecast_net": -136000.0,
+     "actual_net": -128500.0
+    },
+    {
+     "week": "2026-11-23",
+     "forecast_net": -2800.0,
+     "actual_net": 3900.0
+    }
+   ],
+   "feed_hours_since_sync": {
+    "bank": 8.7,
+    "shopify": 3.5,
+    "amazon": 19.2,
+    "accounting": 8.2,
+    "bill_pay": 18.5
+   },
+   "cash_runs": [
+    {
+     "week": "2026-10-26",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-02",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-09",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-16",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-23",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-30",
+     "status": "approved"
+    }
+   ],
+   "projected_lows": [
+    {
+     "week": "2026-11-30",
+     "low_point": 1300700.0
+    },
+    {
+     "week": "2026-12-07",
+     "low_point": 1354100.0
+    },
+    {
+     "week": "2026-12-14",
+     "low_point": 1278300.0
+    },
+    {
+     "week": "2026-12-21",
+     "low_point": 1273100.0
+    }
+   ]
+  },
+  {
+   "id": "B-05",
+   "name": "Hollis & Pine",
+   "category": "Furniture",
+   "annual_sales": 22000000,
+   "weekly_outflow": 365000.0,
+   "floor": 740000.0,
+   "operating_balance": 1302000.0,
+   "history": [
+    {
+     "week": "2026-09-07",
+     "forecast_net": -63700.0,
+     "actual_net": -45500.0
+    },
+    {
+     "week": "2026-09-14",
+     "forecast_net": -11300.0,
+     "actual_net": 20500.0
+    },
+    {
+     "week": "2026-09-21",
+     "forecast_net": -3800.0,
+     "actual_net": 9400.0
+    },
+    {
+     "week": "2026-09-28",
+     "forecast_net": 113700.0,
+     "actual_net": 104400.0
+    },
+    {
+     "week": "2026-10-05",
+     "forecast_net": 15700.0,
+     "actual_net": 22400.0
+    },
+    {
+     "week": "2026-10-12",
+     "forecast_net": -22000.0,
+     "actual_net": -18300.0
+    },
+    {
+     "week": "2026-10-19",
+     "forecast_net": 2300.0,
+     "actual_net": 600.0
+    },
+    {
+     "week": "2026-10-26",
+     "forecast_net": 320900.0,
+     "actual_net": -7600.0
+    },
+    {
+     "week": "2026-11-02",
+     "forecast_net": 75400.0,
+     "actual_net": 65800.0
+    },
+    {
+     "week": "2026-11-09",
+     "forecast_net": -13500.0,
+     "actual_net": -15000.0
+    },
+    {
+     "week": "2026-11-16",
+     "forecast_net": -59900.0,
+     "actual_net": -67300.0
+    },
+    {
+     "week": "2026-11-23",
+     "forecast_net": -44700.0,
+     "actual_net": -15300.0
+    }
+   ],
+   "feed_hours_since_sync": {
+    "bank": 6.6,
+    "shopify": 1.6,
+    "amazon": 18.0,
+    "accounting": 17.1,
+    "bill_pay": 14.3
+   },
+   "cash_runs": [
+    {
+     "week": "2026-10-26",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-02",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-09",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-16",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-23",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-30",
+     "status": "approved"
+    }
+   ],
+   "projected_lows": [
+    {
+     "week": "2026-11-30",
+     "low_point": 1104700.0
+    },
+    {
+     "week": "2026-12-07",
+     "low_point": 1124000.0
+    },
+    {
+     "week": "2026-12-14",
+     "low_point": 1169900.0
+    },
+    {
+     "week": "2026-12-21",
+     "low_point": 1147900.0
+    }
+   ]
+  },
+  {
+   "id": "B-06",
+   "name": "Northfold Outerwear",
+   "category": "Apparel",
+   "annual_sales": 27000000,
+   "weekly_outflow": 490500.0,
+   "floor": 900000.0,
+   "operating_balance": 1591900.0,
+   "history": [
+    {
+     "week": "2026-09-07",
+     "forecast_net": 108000.0,
+     "actual_net": 117800.0
+    },
+    {
+     "week": "2026-09-14",
+     "forecast_net": -11200.0,
+     "actual_net": -34700.0
+    },
+    {
+     "week": "2026-09-21",
+     "forecast_net": 28600.0,
+     "actual_net": 19500.0
+    },
+    {
+     "week": "2026-09-28",
+     "forecast_net": 54500.0,
+     "actual_net": 66200.0
+    },
+    {
+     "week": "2026-10-05",
+     "forecast_net": 11600.0,
+     "actual_net": 6400.0
+    },
+    {
+     "week": "2026-10-12",
+     "forecast_net": -105500.0,
+     "actual_net": -74800.0
+    },
+    {
+     "week": "2026-10-19",
+     "forecast_net": -2300.0,
+     "actual_net": -8700.0
+    },
+    {
+     "week": "2026-10-26",
+     "forecast_net": -68300.0,
+     "actual_net": -69200.0
+    },
+    {
+     "week": "2026-11-02",
+     "forecast_net": 123900.0,
+     "actual_net": 109200.0
+    },
+    {
+     "week": "2026-11-09",
+     "forecast_net": 34100.0,
+     "actual_net": 43300.0
+    },
+    {
+     "week": "2026-11-16",
+     "forecast_net": -39200.0,
+     "actual_net": 2100.0
+    },
+    {
+     "week": "2026-11-23",
+     "forecast_net": 204800.0,
+     "actual_net": 211500.0
+    }
+   ],
+   "feed_hours_since_sync": {
+    "bank": 18.1,
+    "shopify": 144.5,
+    "amazon": 16.0,
+    "accounting": 13.9,
+    "bill_pay": 6.8
+   },
+   "cash_runs": [
+    {
+     "week": "2026-10-26",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-02",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-09",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-16",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-23",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-30",
+     "status": "approved"
+    }
+   ],
+   "projected_lows": [
+    {
+     "week": "2026-11-30",
+     "low_point": 1430700.0
+    },
+    {
+     "week": "2026-12-07",
+     "low_point": 1468800.0
+    },
+    {
+     "week": "2026-12-14",
+     "low_point": 1375000.0
+    },
+    {
+     "week": "2026-12-21",
+     "low_point": 1306300.0
+    }
+   ]
+  },
+  {
+   "id": "B-07",
+   "name": "Brightleaf Tea",
+   "category": "Beverage",
+   "annual_sales": 18000000,
+   "weekly_outflow": 296600.0,
+   "floor": 550000.0,
+   "operating_balance": 907500.0,
+   "history": [
+    {
+     "week": "2026-09-07",
+     "forecast_net": -77400.0,
+     "actual_net": -69200.0
+    },
+    {
+     "week": "2026-09-14",
+     "forecast_net": -13700.0,
+     "actual_net": 11600.0
+    },
+    {
+     "week": "2026-09-21",
+     "forecast_net": 95400.0,
+     "actual_net": 115600.0
+    },
+    {
+     "week": "2026-09-28",
+     "forecast_net": -58800.0,
+     "actual_net": -47000.0
+    },
+    {
+     "week": "2026-10-05",
+     "forecast_net": -9300.0,
+     "actual_net": -10900.0
+    },
+    {
+     "week": "2026-10-12",
+     "forecast_net": 17100.0,
+     "actual_net": 17000.0
+    },
+    {
+     "week": "2026-10-19",
+     "forecast_net": -14400.0,
+     "actual_net": -48700.0
+    },
+    {
+     "week": "2026-10-26",
+     "forecast_net": -1100.0,
+     "actual_net": 500.0
+    },
+    {
+     "week": "2026-11-02",
+     "forecast_net": 6500.0,
+     "actual_net": -3200.0
+    },
+    {
+     "week": "2026-11-09",
+     "forecast_net": 89000.0,
+     "actual_net": 98200.0
+    },
+    {
+     "week": "2026-11-16",
+     "forecast_net": 50400.0,
+     "actual_net": 43900.0
+    },
+    {
+     "week": "2026-11-23",
+     "forecast_net": 59000.0,
+     "actual_net": 58300.0
+    }
+   ],
+   "feed_hours_since_sync": {
+    "bank": 10.3,
+    "shopify": 7.2,
+    "amazon": 3.0,
+    "accounting": 15.8,
+    "bill_pay": 17.8
+   },
+   "cash_runs": [
+    {
+     "week": "2026-10-26",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-02",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-09",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-16",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-23",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-30",
+     "status": "approved"
+    }
+   ],
+   "projected_lows": [
+    {
+     "week": "2026-11-30",
+     "low_point": 780500.0
+    },
+    {
+     "week": "2026-12-07",
+     "low_point": 828400.0
+    },
+    {
+     "week": "2026-12-14",
+     "low_point": 765100.0
+    },
+    {
+     "week": "2026-12-21",
+     "low_point": 841300.0
+    }
+   ]
+  },
+  {
+   "id": "B-08",
+   "name": "Marlow Bedding",
+   "category": "Home",
+   "annual_sales": 6000000,
+   "weekly_outflow": 109200.0,
+   "floor": 210000.0,
+   "operating_balance": 416100.0,
+   "history": [
+    {
+     "week": "2026-09-07",
+     "forecast_net": -9800.0,
+     "actual_net": -1900.0
+    },
+    {
+     "week": "2026-09-14",
+     "forecast_net": 20300.0,
+     "actual_net": 8500.0
+    },
+    {
+     "week": "2026-09-21",
+     "forecast_net": -20900.0,
+     "actual_net": -16700.0
+    },
+    {
+     "week": "2026-09-28",
+     "forecast_net": -14000.0,
+     "actual_net": -15100.0
+    },
+    {
+     "week": "2026-10-05",
+     "forecast_net": 3500.0,
+     "actual_net": 4100.0
+    },
+    {
+     "week": "2026-10-12",
+     "forecast_net": -10600.0,
+     "actual_net": -11700.0
+    },
+    {
+     "week": "2026-10-19",
+     "forecast_net": 33400.0,
+     "actual_net": 37700.0
+    },
+    {
+     "week": "2026-10-26",
+     "forecast_net": 38500.0,
+     "actual_net": 31800.0
+    },
+    {
+     "week": "2026-11-02",
+     "forecast_net": -34500.0,
+     "actual_net": -27700.0
+    },
+    {
+     "week": "2026-11-09",
+     "forecast_net": 24300.0,
+     "actual_net": 26600.0
+    },
+    {
+     "week": "2026-11-16",
+     "forecast_net": -900.0,
+     "actual_net": -3900.0
+    },
+    {
+     "week": "2026-11-23",
+     "forecast_net": 26200.0,
+     "actual_net": 25200.0
+    }
+   ],
+   "feed_hours_since_sync": {
+    "bank": 2.7,
+    "shopify": 19.5,
+    "amazon": 1.9,
+    "accounting": 16.5,
+    "bill_pay": 3.3
+   },
+   "cash_runs": [
+    {
+     "week": "2026-10-26",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-02",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-09",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-16",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-23",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-30",
+     "status": "approved"
+    }
+   ],
+   "projected_lows": [
+    {
+     "week": "2026-11-30",
+     "low_point": 354400.0
+    },
+    {
+     "week": "2026-12-07",
+     "low_point": 369300.0
+    },
+    {
+     "week": "2026-12-14",
+     "low_point": 157300.0
+    },
+    {
+     "week": "2026-12-21",
+     "low_point": 392700.0
+    }
+   ]
+  },
+  {
+   "id": "B-09",
+   "name": "Saltgrass Swim",
+   "category": "Apparel",
+   "annual_sales": 27000000,
+   "weekly_outflow": 462500.0,
+   "floor": 940000.0,
+   "operating_balance": 1830400.0,
+   "history": [
+    {
+     "week": "2026-09-07",
+     "forecast_net": 124900.0,
+     "actual_net": 116400.0
+    },
+    {
+     "week": "2026-09-14",
+     "forecast_net": 45600.0,
+     "actual_net": 78900.0
+    },
+    {
+     "week": "2026-09-21",
+     "forecast_net": -39100.0,
+     "actual_net": -34200.0
+    },
+    {
+     "week": "2026-09-28",
+     "forecast_net": -4700.0,
+     "actual_net": -7100.0
+    },
+    {
+     "week": "2026-10-05",
+     "forecast_net": 2900.0,
+     "actual_net": 18900.0
+    },
+    {
+     "week": "2026-10-12",
+     "forecast_net": 18400.0,
+     "actual_net": 8100.0
+    },
+    {
+     "week": "2026-10-19",
+     "forecast_net": 47400.0,
+     "actual_net": 44800.0
+    },
+    {
+     "week": "2026-10-26",
+     "forecast_net": 56000.0,
+     "actual_net": 47900.0
+    },
+    {
+     "week": "2026-11-02",
+     "forecast_net": -68000.0,
+     "actual_net": -98100.0
+    },
+    {
+     "week": "2026-11-09",
+     "forecast_net": 46100.0,
+     "actual_net": 35600.0
+    },
+    {
+     "week": "2026-11-16",
+     "forecast_net": 13900.0,
+     "actual_net": 500.0
+    },
+    {
+     "week": "2026-11-23",
+     "forecast_net": 25300.0,
+     "actual_net": 42800.0
+    }
+   ],
+   "feed_hours_since_sync": {
+    "bank": 9.5,
+    "shopify": 7.5,
+    "amazon": 18.1,
+    "accounting": 9.4,
+    "bill_pay": 9.7
+   },
+   "cash_runs": [
+    {
+     "week": "2026-10-26",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-02",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-09",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-16",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-23",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-30",
+     "status": "approved"
+    }
+   ],
+   "projected_lows": [
+    {
+     "week": "2026-11-30",
+     "low_point": 1642000.0
+    },
+    {
+     "week": "2026-12-07",
+     "low_point": 1638500.0
+    },
+    {
+     "week": "2026-12-14",
+     "low_point": 1641300.0
+    },
+    {
+     "week": "2026-12-21",
+     "low_point": 1502200.0
+    }
+   ]
+  },
+  {
+   "id": "B-10",
+   "name": "Quarry Supply Co",
+   "category": "Home",
+   "annual_sales": 9000000,
+   "weekly_outflow": 147400.0,
+   "floor": 320000.0,
+   "operating_balance": 576300.0,
+   "history": [
+    {
+     "week": "2026-09-07",
+     "forecast_net": -50900.0,
+     "actual_net": -52400.0
+    },
+    {
+     "week": "2026-09-14",
+     "forecast_net": 31300.0,
+     "actual_net": 22500.0
+    },
+    {
+     "week": "2026-09-21",
+     "forecast_net": -2400.0,
+     "actual_net": 2000.0
+    },
+    {
+     "week": "2026-09-28",
+     "forecast_net": 400.0,
+     "actual_net": -1000.0
+    },
+    {
+     "week": "2026-10-05",
+     "forecast_net": 5800.0,
+     "actual_net": 3500.0
+    },
+    {
+     "week": "2026-10-12",
+     "forecast_net": -31300.0,
+     "actual_net": -31700.0
+    },
+    {
+     "week": "2026-10-19",
+     "forecast_net": 22800.0,
+     "actual_net": 19700.0
+    },
+    {
+     "week": "2026-10-26",
+     "forecast_net": 78700.0,
+     "actual_net": 77100.0
+    },
+    {
+     "week": "2026-11-02",
+     "forecast_net": 12200.0,
+     "actual_net": 16400.0
+    },
+    {
+     "week": "2026-11-09",
+     "forecast_net": -12400.0,
+     "actual_net": -10100.0
+    },
+    {
+     "week": "2026-11-16",
+     "forecast_net": -42800.0,
+     "actual_net": -33700.0
+    },
+    {
+     "week": "2026-11-23",
+     "forecast_net": 2000.0,
+     "actual_net": 1000.0
+    }
+   ],
+   "feed_hours_since_sync": {
+    "bank": 4.3,
+    "shopify": 9.7,
+    "amazon": null,
+    "accounting": 6.8,
+    "bill_pay": 5.1
+   },
+   "cash_runs": [
+    {
+     "week": "2026-10-26",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-02",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-09",
+     "status": "approved_late"
+    },
+    {
+     "week": "2026-11-16",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-23",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-30",
+     "status": "approved"
+    }
+   ],
+   "projected_lows": [
+    {
+     "week": "2026-11-30",
+     "low_point": 526000.0
+    },
+    {
+     "week": "2026-12-07",
+     "low_point": 494900.0
+    },
+    {
+     "week": "2026-12-14",
+     "low_point": 484700.0
+    },
+    {
+     "week": "2026-12-21",
+     "low_point": 541300.0
+    }
+   ]
+  },
+  {
+   "id": "B-11",
+   "name": "Juniper Pet",
+   "category": "Pet",
+   "annual_sales": 11000000,
+   "weekly_outflow": 193400.0,
+   "floor": 360000.0,
+   "operating_balance": 633100.0,
+   "history": [
+    {
+     "week": "2026-09-07",
+     "forecast_net": 56600.0,
+     "actual_net": 44300.0
+    },
+    {
+     "week": "2026-09-14",
+     "forecast_net": 9400.0,
+     "actual_net": 12000.0
+    },
+    {
+     "week": "2026-09-21",
+     "forecast_net": -17100.0,
+     "actual_net": -6100.0
+    },
+    {
+     "week": "2026-09-28",
+     "forecast_net": -12200.0,
+     "actual_net": -17000.0
+    },
+    {
+     "week": "2026-10-05",
+     "forecast_net": -19100.0,
+     "actual_net": -11900.0
+    },
+    {
+     "week": "2026-10-12",
+     "forecast_net": -52500.0,
+     "actual_net": -45100.0
+    },
+    {
+     "week": "2026-10-19",
+     "forecast_net": -6000.0,
+     "actual_net": -5900.0
+    },
+    {
+     "week": "2026-10-26",
+     "forecast_net": -58500.0,
+     "actual_net": -57100.0
+    },
+    {
+     "week": "2026-11-02",
+     "forecast_net": -26800.0,
+     "actual_net": -2400.0
+    },
+    {
+     "week": "2026-11-09",
+     "forecast_net": 89900.0,
+     "actual_net": 70100.0
+    },
+    {
+     "week": "2026-11-16",
+     "forecast_net": 66100.0,
+     "actual_net": 46500.0
+    },
+    {
+     "week": "2026-11-23",
+     "forecast_net": 23000.0,
+     "actual_net": 37100.0
+    }
+   ],
+   "feed_hours_since_sync": {
+    "bank": 1.5,
+    "shopify": 19.7,
+    "amazon": 3.0,
+    "accounting": 15.5,
+    "bill_pay": 19.2
+   },
+   "cash_runs": [
+    {
+     "week": "2026-10-26",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-02",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-09",
+     "status": "approved_late"
+    },
+    {
+     "week": "2026-11-16",
+     "status": "awaiting_approval"
+    },
+    {
+     "week": "2026-11-23",
+     "status": "awaiting_approval"
+    },
+    {
+     "week": "2026-11-30",
+     "status": "awaiting_approval"
+    }
+   ],
+   "projected_lows": [
+    {
+     "week": "2026-11-30",
+     "low_point": 572100.0
+    },
+    {
+     "week": "2026-12-07",
+     "low_point": 560500.0
+    },
+    {
+     "week": "2026-12-14",
+     "low_point": 540000.0
+    },
+    {
+     "week": "2026-12-21",
+     "low_point": 545100.0
+    }
+   ]
+  },
+  {
+   "id": "B-12",
+   "name": "Oakhaven Lighting",
+   "category": "Home",
+   "annual_sales": 18000000,
+   "weekly_outflow": 304800.0,
+   "floor": 560000.0,
+   "operating_balance": 1065900.0,
+   "history": [
+    {
+     "week": "2026-09-07",
+     "forecast_net": -55800.0,
+     "actual_net": -66800.0
+    },
+    {
+     "week": "2026-09-14",
+     "forecast_net": 37600.0,
+     "actual_net": 40500.0
+    },
+    {
+     "week": "2026-09-21",
+     "forecast_net": 71700.0,
+     "actual_net": 59500.0
+    },
+    {
+     "week": "2026-09-28",
+     "forecast_net": 18700.0,
+     "actual_net": 37000.0
+    },
+    {
+     "week": "2026-10-05",
+     "forecast_net": 142500.0,
+     "actual_net": 162100.0
+    },
+    {
+     "week": "2026-10-12",
+     "forecast_net": -9300.0,
+     "actual_net": -13300.0
+    },
+    {
+     "week": "2026-10-19",
+     "forecast_net": 12200.0,
+     "actual_net": 22300.0
+    },
+    {
+     "week": "2026-10-26",
+     "forecast_net": 61600.0,
+     "actual_net": 62300.0
+    },
+    {
+     "week": "2026-11-02",
+     "forecast_net": 11700.0,
+     "actual_net": 17700.0
+    },
+    {
+     "week": "2026-11-09",
+     "forecast_net": 43600.0,
+     "actual_net": 43200.0
+    },
+    {
+     "week": "2026-11-16",
+     "forecast_net": -128100.0,
+     "actual_net": -121200.0
+    },
+    {
+     "week": "2026-11-23",
+     "forecast_net": -12700.0,
+     "actual_net": -3200.0
+    }
+   ],
+   "feed_hours_since_sync": {
+    "bank": 9.5,
+    "shopify": 5.8,
+    "amazon": 10.0,
+    "accounting": 15.6,
+    "bill_pay": 10.4
+   },
+   "cash_runs": [
+    {
+     "week": "2026-10-26",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-02",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-09",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-16",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-23",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-30",
+     "status": "approved"
+    }
+   ],
+   "projected_lows": [
+    {
+     "week": "2026-11-30",
+     "low_point": 913700.0
+    },
+    {
+     "week": "2026-12-07",
+     "low_point": 923900.0
+    },
+    {
+     "week": "2026-12-14",
+     "low_point": 954200.0
+    },
+    {
+     "week": "2026-12-21",
+     "low_point": 934400.0
+    }
+   ]
+  },
+  {
+   "id": "B-13",
+   "name": "Riverstone Coffee",
+   "category": "Beverage",
+   "annual_sales": 18000000,
+   "weekly_outflow": 300800.0,
+   "floor": 550000.0,
+   "operating_balance": 1033000.0,
+   "history": [
+    {
+     "week": "2026-09-07",
+     "forecast_net": -29400.0,
+     "actual_net": -43900.0
+    },
+    {
+     "week": "2026-09-14",
+     "forecast_net": -59100.0,
+     "actual_net": -65800.0
+    },
+    {
+     "week": "2026-09-21",
+     "forecast_net": -46000.0,
+     "actual_net": -35800.0
+    },
+    {
+     "week": "2026-09-28",
+     "forecast_net": 60000.0,
+     "actual_net": 59500.0
+    },
+    {
+     "week": "2026-10-05",
+     "forecast_net": 68900.0,
+     "actual_net": 58800.0
+    },
+    {
+     "week": "2026-10-12",
+     "forecast_net": 20600.0,
+     "actual_net": 8800.0
+    },
+    {
+     "week": "2026-10-19",
+     "forecast_net": -40600.0,
+     "actual_net": -18500.0
+    },
+    {
+     "week": "2026-10-26",
+     "forecast_net": 25500.0,
+     "actual_net": 13900.0
+    },
+    {
+     "week": "2026-11-02",
+     "forecast_net": 23500.0,
+     "actual_net": 47700.0
+    },
+    {
+     "week": "2026-11-09",
+     "forecast_net": -97800.0,
+     "actual_net": -100400.0
+    },
+    {
+     "week": "2026-11-16",
+     "forecast_net": -200.0,
+     "actual_net": -5800.0
+    },
+    {
+     "week": "2026-11-23",
+     "forecast_net": 2200.0,
+     "actual_net": 1500.0
+    }
+   ],
+   "feed_hours_since_sync": {
+    "bank": 17.8,
+    "shopify": 6.1,
+    "amazon": 14.6,
+    "accounting": 2.4,
+    "bill_pay": 2.0
+   },
+   "cash_runs": [
+    {
+     "week": "2026-10-26",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-02",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-09",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-16",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-23",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-30",
+     "status": "approved"
+    }
+   ],
+   "projected_lows": [
+    {
+     "week": "2026-11-30",
+     "low_point": 925900.0
+    },
+    {
+     "week": "2026-12-07",
+     "low_point": 827300.0
+    },
+    {
+     "week": "2026-12-14",
+     "low_point": 827400.0
+    },
+    {
+     "week": "2026-12-21",
+     "low_point": 701600.0
+    }
+   ]
+  },
+  {
+   "id": "B-14",
+   "name": "Palisade Footwear",
+   "category": "Apparel",
+   "annual_sales": 27000000,
+   "weekly_outflow": 489000.0,
+   "floor": 980000.0,
+   "operating_balance": 5625500.0,
+   "history": [
+    {
+     "week": "2026-09-07",
+     "forecast_net": 42000.0,
+     "actual_net": 68100.0
+    },
+    {
+     "week": "2026-09-14",
+     "forecast_net": -20700.0,
+     "actual_net": -18800.0
+    },
+    {
+     "week": "2026-09-21",
+     "forecast_net": 14800.0,
+     "actual_net": 19800.0
+    },
+    {
+     "week": "2026-09-28",
+     "forecast_net": 16900.0,
+     "actual_net": 1700.0
+    },
+    {
+     "week": "2026-10-05",
+     "forecast_net": -28500.0,
+     "actual_net": -22700.0
+    },
+    {
+     "week": "2026-10-12",
+     "forecast_net": -68500.0,
+     "actual_net": -74400.0
+    },
+    {
+     "week": "2026-10-19",
+     "forecast_net": 34200.0,
+     "actual_net": 18300.0
+    },
+    {
+     "week": "2026-10-26",
+     "forecast_net": -11500.0,
+     "actual_net": 100.0
+    },
+    {
+     "week": "2026-11-02",
+     "forecast_net": 70000.0,
+     "actual_net": 74900.0
+    },
+    {
+     "week": "2026-11-09",
+     "forecast_net": 124600.0,
+     "actual_net": 135300.0
+    },
+    {
+     "week": "2026-11-16",
+     "forecast_net": 67000.0,
+     "actual_net": 39200.0
+    },
+    {
+     "week": "2026-11-23",
+     "forecast_net": -58000.0,
+     "actual_net": -70700.0
+    }
+   ],
+   "feed_hours_since_sync": {
+    "bank": 18.6,
+    "shopify": 10.1,
+    "amazon": 14.6,
+    "accounting": 2.3,
+    "bill_pay": 14.1
+   },
+   "cash_runs": [
+    {
+     "week": "2026-10-26",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-02",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-09",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-16",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-23",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-30",
+     "status": "approved"
+    }
+   ],
+   "projected_lows": [
+    {
+     "week": "2026-11-30",
+     "low_point": 5405000.0
+    },
+    {
+     "week": "2026-12-07",
+     "low_point": 5348600.0
+    },
+    {
+     "week": "2026-12-14",
+     "low_point": 5379800.0
+    },
+    {
+     "week": "2026-12-21",
+     "low_point": 5348100.0
+    }
+   ]
+  },
+  {
+   "id": "B-15",
+   "name": "Wren Skincare",
+   "category": "Beauty",
+   "annual_sales": 6000000,
+   "weekly_outflow": 101400.0,
+   "floor": 160000.0,
+   "operating_balance": 304900.0,
+   "history": [
+    {
+     "week": "2026-09-07",
+     "forecast_net": 24200.0,
+     "actual_net": 25100.0
+    },
+    {
+     "week": "2026-09-14",
+     "forecast_net": -20400.0,
+     "actual_net": -21400.0
+    },
+    {
+     "week": "2026-09-21",
+     "forecast_net": 6200.0,
+     "actual_net": -100.0
+    },
+    {
+     "week": "2026-09-28",
+     "forecast_net": -8200.0,
+     "actual_net": -7200.0
+    },
+    {
+     "week": "2026-10-05",
+     "forecast_net": 14400.0,
+     "actual_net": 19600.0
+    },
+    {
+     "week": "2026-10-12",
+     "forecast_net": -5200.0,
+     "actual_net": -2200.0
+    },
+    {
+     "week": "2026-10-19",
+     "forecast_net": 10700.0,
+     "actual_net": 13200.0
+    },
+    {
+     "week": "2026-10-26",
+     "forecast_net": -9300.0,
+     "actual_net": -15400.0
+    },
+    {
+     "week": "2026-11-02",
+     "forecast_net": 10300.0,
+     "actual_net": 1200.0
+    },
+    {
+     "week": "2026-11-09",
+     "forecast_net": 15000.0,
+     "actual_net": 13900.0
+    },
+    {
+     "week": "2026-11-16",
+     "forecast_net": -14100.0,
+     "actual_net": -11200.0
+    },
+    {
+     "week": "2026-11-23",
+     "forecast_net": -3700.0,
+     "actual_net": -4200.0
+    }
+   ],
+   "feed_hours_since_sync": {
+    "bank": 19.5,
+    "shopify": 16.2,
+    "amazon": 17.5,
+    "accounting": 4.3,
+    "bill_pay": 12.1
+   },
+   "cash_runs": [
+    {
+     "week": "2026-10-26",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-02",
+     "status": "approved_late"
+    },
+    {
+     "week": "2026-11-09",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-16",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-23",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-30",
+     "status": "approved"
+    }
+   ],
+   "projected_lows": [
+    {
+     "week": "2026-11-30",
+     "low_point": 252500.0
+    },
+    {
+     "week": "2026-12-07",
+     "low_point": 247300.0
+    },
+    {
+     "week": "2026-12-14",
+     "low_point": 250100.0
+    },
+    {
+     "week": "2026-12-21",
+     "low_point": 241000.0
+    }
+   ]
+  },
+  {
+   "id": "B-16",
+   "name": "Ashby Rugs",
+   "category": "Home",
+   "annual_sales": 8000000,
+   "weekly_outflow": 144800.0,
+   "floor": 310000.0,
+   "operating_balance": 594600.0,
+   "history": [
+    {
+     "week": "2026-09-07",
+     "forecast_net": -48200.0,
+     "actual_net": -46600.0
+    },
+    {
+     "week": "2026-09-14",
+     "forecast_net": -13800.0,
+     "actual_net": -9600.0
+    },
+    {
+     "week": "2026-09-21",
+     "forecast_net": -47000.0,
+     "actual_net": -41200.0
+    },
+    {
+     "week": "2026-09-28",
+     "forecast_net": -53200.0,
+     "actual_net": -54900.0
+    },
+    {
+     "week": "2026-10-05",
+     "forecast_net": -1500.0,
+     "actual_net": 6100.0
+    },
+    {
+     "week": "2026-10-12",
+     "forecast_net": -13200.0,
+     "actual_net": -1800.0
+    },
+    {
+     "week": "2026-10-19",
+     "forecast_net": 6800.0,
+     "actual_net": 18100.0
+    },
+    {
+     "week": "2026-10-26",
+     "forecast_net": -36700.0,
+     "actual_net": -36700.0
+    },
+    {
+     "week": "2026-11-02",
+     "forecast_net": -9800.0,
+     "actual_net": -600.0
+    },
+    {
+     "week": "2026-11-09",
+     "forecast_net": -2200.0,
+     "actual_net": -6200.0
+    },
+    {
+     "week": "2026-11-16",
+     "forecast_net": 17100.0,
+     "actual_net": 20400.0
+    },
+    {
+     "week": "2026-11-23",
+     "forecast_net": 17900.0,
+     "actual_net": 15000.0
+    }
+   ],
+   "feed_hours_since_sync": {
+    "bank": 6.3,
+    "shopify": 9.4,
+    "amazon": 11.5,
+    "accounting": 5.9,
+    "bill_pay": 11.8
+   },
+   "cash_runs": [
+    {
+     "week": "2026-10-26",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-02",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-09",
+     "status": "approved_late"
+    },
+    {
+     "week": "2026-11-16",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-23",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-30",
+     "status": "approved"
+    }
+   ],
+   "projected_lows": [
+    {
+     "week": "2026-11-30",
+     "low_point": 533700.0
+    },
+    {
+     "week": "2026-12-07",
+     "low_point": 318700.0
+    },
+    {
+     "week": "2026-12-14",
+     "low_point": 524000.0
+    },
+    {
+     "week": "2026-12-21",
+     "low_point": 537200.0
+    }
+   ]
+  },
+  {
+   "id": "B-17",
+   "name": "Kestrel Bikes",
+   "category": "Outdoor",
+   "annual_sales": 18000000,
+   "weekly_outflow": 324500.0,
+   "floor": 630000.0,
+   "operating_balance": 1192700.0,
+   "history": [
+    {
+     "week": "2026-09-07",
+     "forecast_net": 57600.0,
+     "actual_net": 40900.0
+    },
+    {
+     "week": "2026-09-14",
+     "forecast_net": 122200.0,
+     "actual_net": 111600.0
+    },
+    {
+     "week": "2026-09-21",
+     "forecast_net": 73100.0,
+     "actual_net": 69700.0
+    },
+    {
+     "week": "2026-09-28",
+     "forecast_net": -11500.0,
+     "actual_net": 5700.0
+    },
+    {
+     "week": "2026-10-05",
+     "forecast_net": -23500.0,
+     "actual_net": -28400.0
+    },
+    {
+     "week": "2026-10-12",
+     "forecast_net": -27200.0,
+     "actual_net": -27200.0
+    },
+    {
+     "week": "2026-10-19",
+     "forecast_net": 80900.0,
+     "actual_net": -5900.0
+    },
+    {
+     "week": "2026-10-26",
+     "forecast_net": 112400.0,
+     "actual_net": 30800.0
+    },
+    {
+     "week": "2026-11-02",
+     "forecast_net": 46200.0,
+     "actual_net": -26400.0
+    },
+    {
+     "week": "2026-11-09",
+     "forecast_net": 44600.0,
+     "actual_net": -37800.0
+    },
+    {
+     "week": "2026-11-16",
+     "forecast_net": 62100.0,
+     "actual_net": -30900.0
+    },
+    {
+     "week": "2026-11-23",
+     "forecast_net": 81000.0,
+     "actual_net": -19300.0
+    }
+   ],
+   "feed_hours_since_sync": {
+    "bank": 145.9,
+    "shopify": 15.3,
+    "amazon": 9.3,
+    "accounting": 5.6,
+    "bill_pay": 4.5
+   },
+   "cash_runs": [
+    {
+     "week": "2026-10-26",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-02",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-09",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-16",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-23",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-30",
+     "status": "approved"
+    }
+   ],
+   "projected_lows": [
+    {
+     "week": "2026-11-30",
+     "low_point": 1052400.0
+    },
+    {
+     "week": "2026-12-07",
+     "low_point": 1061300.0
+    },
+    {
+     "week": "2026-12-14",
+     "low_point": 1107300.0
+    },
+    {
+     "week": "2026-12-21",
+     "low_point": 1066300.0
+    }
+   ]
+  },
+  {
+   "id": "B-18",
+   "name": "Seabright Snacks",
+   "category": "Food",
+   "annual_sales": 27000000,
+   "weekly_outflow": 497900.0,
+   "floor": 920000.0,
+   "operating_balance": 1816700.0,
+   "history": [
+    {
+     "week": "2026-09-07",
+     "forecast_net": -17700.0,
+     "actual_net": -25100.0
+    },
+    {
+     "week": "2026-09-14",
+     "forecast_net": 13000.0,
+     "actual_net": -21800.0
+    },
+    {
+     "week": "2026-09-21",
+     "forecast_net": 23000.0,
+     "actual_net": 50200.0
+    },
+    {
+     "week": "2026-09-28",
+     "forecast_net": 68300.0,
+     "actual_net": 100200.0
+    },
+    {
+     "week": "2026-10-05",
+     "forecast_net": -97400.0,
+     "actual_net": -94300.0
+    },
+    {
+     "week": "2026-10-12",
+     "forecast_net": -78900.0,
+     "actual_net": -81200.0
+    },
+    {
+     "week": "2026-10-19",
+     "forecast_net": -116500.0,
+     "actual_net": -107700.0
+    },
+    {
+     "week": "2026-10-26",
+     "forecast_net": 76400.0,
+     "actual_net": 88500.0
+    },
+    {
+     "week": "2026-11-02",
+     "forecast_net": 99900.0,
+     "actual_net": 89900.0
+    },
+    {
+     "week": "2026-11-09",
+     "forecast_net": -93100.0,
+     "actual_net": -100500.0
+    },
+    {
+     "week": "2026-11-16",
+     "forecast_net": 24700.0,
+     "actual_net": 33600.0
+    },
+    {
+     "week": "2026-11-23",
+     "forecast_net": 25200.0,
+     "actual_net": 14600.0
+    }
+   ],
+   "feed_hours_since_sync": {
+    "bank": 3.8,
+    "shopify": 8.6,
+    "amazon": 8.5,
+    "accounting": 3.0,
+    "bill_pay": 14.5
+   },
+   "cash_runs": [
+    {
+     "week": "2026-10-26",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-02",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-09",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-16",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-23",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-30",
+     "status": "approved"
+    }
+   ],
+   "projected_lows": [
+    {
+     "week": "2026-11-30",
+     "low_point": 1649700.0
+    },
+    {
+     "week": "2026-12-07",
+     "low_point": 1590400.0
+    },
+    {
+     "week": "2026-12-14",
+     "low_point": 1677400.0
+    },
+    {
+     "week": "2026-12-21",
+     "low_point": 1650100.0
+    }
+   ]
+  },
+  {
+   "id": "B-19",
+   "name": "Meadowlark Kids",
+   "category": "Apparel",
+   "annual_sales": 22000000,
+   "weekly_outflow": 392200.0,
+   "floor": 720000.0,
+   "operating_balance": 1151600.0,
+   "history": [
+    {
+     "week": "2026-09-07",
+     "forecast_net": 37900.0,
+     "actual_net": 17300.0
+    },
+    {
+     "week": "2026-09-14",
+     "forecast_net": 51600.0,
+     "actual_net": 23700.0
+    },
+    {
+     "week": "2026-09-21",
+     "forecast_net": 77500.0,
+     "actual_net": 92100.0
+    },
+    {
+     "week": "2026-09-28",
+     "forecast_net": -92500.0,
+     "actual_net": -107400.0
+    },
+    {
+     "week": "2026-10-05",
+     "forecast_net": 32900.0,
+     "actual_net": 64100.0
+    },
+    {
+     "week": "2026-10-12",
+     "forecast_net": -33900.0,
+     "actual_net": -19000.0
+    },
+    {
+     "week": "2026-10-19",
+     "forecast_net": -45100.0,
+     "actual_net": -42700.0
+    },
+    {
+     "week": "2026-10-26",
+     "forecast_net": -22400.0,
+     "actual_net": -19800.0
+    },
+    {
+     "week": "2026-11-02",
+     "forecast_net": 49700.0,
+     "actual_net": 59700.0
+    },
+    {
+     "week": "2026-11-09",
+     "forecast_net": 70700.0,
+     "actual_net": 53200.0
+    },
+    {
+     "week": "2026-11-16",
+     "forecast_net": -80900.0,
+     "actual_net": -108600.0
+    },
+    {
+     "week": "2026-11-23",
+     "forecast_net": 31800.0,
+     "actual_net": 18800.0
+    }
+   ],
+   "feed_hours_since_sync": {
+    "bank": 18.9,
+    "shopify": 10.2,
+    "amazon": 5.9,
+    "accounting": 18.3,
+    "bill_pay": 17.0
+   },
+   "cash_runs": [
+    {
+     "week": "2026-10-26",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-02",
+     "status": "approved_late"
+    },
+    {
+     "week": "2026-11-09",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-16",
+     "status": "awaiting_approval"
+    },
+    {
+     "week": "2026-11-23",
+     "status": "awaiting_approval"
+    },
+    {
+     "week": "2026-11-30",
+     "status": "awaiting_approval"
+    }
+   ],
+   "projected_lows": [
+    {
+     "week": "2026-11-30",
+     "low_point": 1016300.0
+    },
+    {
+     "week": "2026-12-07",
+     "low_point": 1028900.0
+    },
+    {
+     "week": "2026-12-14",
+     "low_point": 541200.0
+    },
+    {
+     "week": "2026-12-21",
+     "low_point": 1085600.0
+    }
+   ]
+  },
+  {
+   "id": "B-20",
+   "name": "Ironbark Grills",
+   "category": "Outdoor",
+   "annual_sales": 6000000,
+   "weekly_outflow": 102700.0,
+   "floor": 170000.0,
+   "operating_balance": 297400.0,
+   "history": [
+    {
+     "week": "2026-09-07",
+     "forecast_net": -21000.0,
+     "actual_net": -17700.0
+    },
+    {
+     "week": "2026-09-14",
+     "forecast_net": -23200.0,
+     "actual_net": -15900.0
+    },
+    {
+     "week": "2026-09-21",
+     "forecast_net": 14400.0,
+     "actual_net": 20200.0
+    },
+    {
+     "week": "2026-09-28",
+     "forecast_net": -8800.0,
+     "actual_net": -10900.0
+    },
+    {
+     "week": "2026-10-05",
+     "forecast_net": 4900.0,
+     "actual_net": -2200.0
+    },
+    {
+     "week": "2026-10-12",
+     "forecast_net": -2400.0,
+     "actual_net": -3400.0
+    },
+    {
+     "week": "2026-10-19",
+     "forecast_net": 5300.0,
+     "actual_net": 8100.0
+    },
+    {
+     "week": "2026-10-26",
+     "forecast_net": -39600.0,
+     "actual_net": -41200.0
+    },
+    {
+     "week": "2026-11-02",
+     "forecast_net": 9600.0,
+     "actual_net": 9000.0
+    },
+    {
+     "week": "2026-11-09",
+     "forecast_net": 36100.0,
+     "actual_net": 27100.0
+    },
+    {
+     "week": "2026-11-16",
+     "forecast_net": 3700.0,
+     "actual_net": 9500.0
+    },
+    {
+     "week": "2026-11-23",
+     "forecast_net": -8100.0,
+     "actual_net": -9500.0
+    }
+   ],
+   "feed_hours_since_sync": {
+    "bank": 14.3,
+    "shopify": 2.0,
+    "amazon": 13.3,
+    "accounting": 17.7,
+    "bill_pay": 9.5
+   },
+   "cash_runs": [
+    {
+     "week": "2026-10-26",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-02",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-09",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-16",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-23",
+     "status": "approved"
+    },
+    {
+     "week": "2026-11-30",
+     "status": "approved"
+    }
+   ],
+   "projected_lows": [
+    {
+     "week": "2026-11-30",
+     "low_point": 241300.0
+    },
+    {
+     "week": "2026-12-07",
+     "low_point": 264000.0
+    },
+    {
+     "week": "2026-12-14",
+     "low_point": 278600.0
+    },
+    {
+     "week": "2026-12-21",
+     "low_point": 258200.0
+    }
+   ]
+  }
+ ]
+}

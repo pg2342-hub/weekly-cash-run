@@ -89,7 +89,7 @@ def decide(case_id: str, client, use_simulator: bool = True) -> tuple[dict, dict
     t0 = time.time()
     for _ in range(MAX_TURNS):
         resp = client.beta.messages.create(
-            model=MODEL, max_tokens=32000, system=system, tools=tools, messages=messages,
+            model=MODEL, max_tokens=16000, system=system, tools=tools, messages=messages,
             output_config={"effort": "high"},
             betas=["server-side-fallback-2026-07-01"], fallbacks="default",
         )

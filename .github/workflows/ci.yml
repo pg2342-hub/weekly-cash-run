@@ -15,6 +15,8 @@ jobs:
         run: python -m pytest -q tests
       - name: Answer key passes its own gate
         run: golive run golive.yml --agent agent:oracle_agent --out reports/oracle
+      - name: Forecast health monitor (20 brands)
+        run: python -m health.monitor
       - name: Rules engine baseline (expected NO-GO)
         run: golive run golive.yml --agent agent:rules_agent --out reports/rules || true
       - name: Gate on the recorded Claude runs
