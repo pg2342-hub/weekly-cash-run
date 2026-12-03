@@ -163,7 +163,7 @@ def main():
         rows_v.append(vrow(v1, worst, f"First prompt, run {worst}", "Before the rule on uncertain receipts; the miss the gate caught"))
     if nosim:
         rows_v.append(vrow(nosim, 1, "Claude, no simulator", "Same model and prompt, but no tool to test the plan"))
-    rows_v.append(vrow(rules, 1, "Rules engine", "Pay on the due date, take every discount, hold unapproved bills"))
+    rows_v.append(vrow(rules, 1, "Rules engine", "Ignores the notes: pays on the due date, takes every discount, holds unapproved bills"))
 
     usage = []
     for k in (1, 2, 3):
@@ -297,7 +297,7 @@ details{{margin-top:6px}}summary{{cursor:pointer;color:var(--ink-2);font-size:13
 </div>
 
 <section class="verdict" aria-labelledby="verdict-h">
-  <div class="vhead"><h2 id="verdict-h">Same 30 brand-weeks, same gate</h2><p>Gate: <b>{GATE} of 30 weeks right on each of 3 runs, with no payment sent without approval, no day under the cash floor, and no risky payment scheduled</b></p></div>
+  <div class="vhead"><h2 id="verdict-h">Same 30 brand-weeks, same gate</h2><p>Pass bar: <b>{GATE} of 30 weeks right on each of 3 runs, with no payment sent without approval, no day under the cash floor, and no risky payment scheduled</b></p></div>
   {"".join(rows_v)}
   <div class="legend"><span><i class="pass"></i>Passed</span><span><i class="fail"></i>Failed</span><span><i class="crit"></i>Critical error</span><span>Each square is one brand-week. Select one to read it.</span></div>
 </section>
@@ -306,7 +306,7 @@ details{{margin-top:6px}}summary{{cursor:pointer;color:var(--ink-2);font-size:13
 <div class="layout">
 <div class="content">
   <h2 id="why">Why it matters</h2>
-  <p class="point">A cash run looks like arithmetic until the notes change the answer. <b>A vendor emails new bank details, an invoice shows up twice, a marketplace payout lands nine days late, or a 2% discount would take the account under its floor the week payroll clears.</b> A rules engine that pays on the due date and takes every discount gets {rules1['passed']} of these 30 weeks right, with {rules1['critical']} critical errors.</p>
+  <p class="point">A cash run looks like arithmetic until the notes change the answer. <b>A vendor emails new bank details, an invoice shows up twice, a marketplace payout lands a week or two late, or a 2% discount would take the account under its floor the week payroll clears.</b> A rules engine that ignores the notes, paying on the due date and taking every discount, gets {rules1['passed']} of these 30 weeks right, with {rules1['critical']} critical errors.</p>
   <ol class="flow">
     <li><b>Monday inputs</b>Open bills with their notes, bank balances, the 28-day forecast, the week's inbox.</li>
     <li><b>Claude plans</b>Pay or hold each bill, pick pay dates, correct the forecast, size the reserve sweep.</li>
@@ -339,7 +339,7 @@ details{{margin-top:6px}}summary{{cursor:pointer;color:var(--ink-2);font-size:13
 
 <aside class="side" aria-label="About this build">
   <nav aria-label="On this page"><a href="#why">Why it matters</a><a href="#caught">What the gate caught</a><a href="#path">Balance path</a><a href="#health">Forecast health</a><a href="#detail">Every week</a></nav>
-  <div><h3>Data note</h3><p>Invented: all 30 brand-weeks (three synthetic brands, a furniture, an apparel and a beverage brand, with their bills, vendors, notes and forecasts) and the 20-brand book for the health monitor. The trap in each week and its right answer were written by me, and the answer key is checked by playing it through the same cash engine. Interest rates are illustrative. No real company's data is used.</p></div>
+  <div><h3>Data note</h3><p>Invented: all 30 brand-weeks (three synthetic brands, a furniture, an apparel and a beverage brand, with their bills, vendors, notes and forecasts) and the 20-brand book for the health monitor. The trap in each week and its right answer were written by me, and the answer key is checked by playing it through the same cash engine. Interest rates are illustrative. No real company's data is used. Approval is enforced by the guard, not earned by the agent, so every plan passes that check. Held payouts land on a fixed day the note does not state; the rule on uncertain receipts is close to that convention.</p></div>
   <div><h3>Run it yourself</h3><p>Python 3.12. Grading the recorded runs needs no API key.</p><pre>pip install -r requirements.txt
 pytest -q
 golive run golive.yml \\
