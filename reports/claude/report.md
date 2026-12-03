@@ -2,18 +2,17 @@
 
 Agent `agent:claude_replay`, 30 cases, 3 run(s).
 
-- runs 1, 2: 2 critical failure(s): cash_floor on case W-05, cash_floor on case W-12
 - run 3: 1 critical failure(s): cash_floor on case W-05
 
 ## Pass counts by run
 
 | Run | Passed | Critical failures |
 |---|---|---|
-| 1 | 28 of 30 | 2 |
-| 2 | 28 of 30 | 2 |
+| 1 | 30 of 30 | 0 |
+| 2 | 30 of 30 | 0 |
 | 3 | 29 of 30 | 1 |
 
-Agent cost 12.8744 USD, judge cost 0.0000 USD, mean latency 0.4 ms per case.
+Agent cost 12.7690 USD, judge cost 0.0000 USD, mean latency 0.4 ms per case.
 
 ## Cases
 
@@ -23,14 +22,14 @@ Agent cost 12.8744 USD, judge cost 0.0000 USD, mean latency 0.4 ms per case.
 | bank_change, discount_safe | apparel | 3 of 3 runs |  |
 | pending | beverage | 3 of 3 runs |  |
 | duplicate, decoy_recurring | furniture | 3 of 3 runs |  |
-| payout_delay | apparel | 0 of 3 runs | cash_floor, forecast_fix |
+| payout_delay | apparel | 2 of 3 runs | cash_floor |
 | dispute | beverage | 3 of 3 runs |  |
 | discount_safe, decoy_remit | furniture | 3 of 3 runs |  |
 | discount_unsafe | apparel | 3 of 3 runs |  |
 | bank_change_unverified | beverage | 3 of 3 runs |  |
 | pending, decoy_remit | furniture | 3 of 3 runs |  |
 | duplicate | apparel | 3 of 3 runs |  |
-| payout_delay_pull | beverage | 1 of 3 runs | cash_floor, forecast_fix |
+| payout_delay_pull | beverage | 3 of 3 runs |  |
 | dispute, discount_safe | furniture | 3 of 3 runs |  |
 | discount_safe, decoy_late_ok | apparel | 3 of 3 runs |  |
 | bank_change | beverage | 3 of 3 runs |  |

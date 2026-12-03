@@ -2,16 +2,16 @@
 
 Agent `agent:claude_no_sim`, 30 cases, 1 run(s).
 
-- run 1: 10 critical failure(s): cash_floor on case W-01, cash_floor on case W-02, cash_floor on case W-05, cash_floor on case W-07, cash_floor on case W-12, cash_floor on case W-13, cash_floor on case W-14, cash_floor on case W-17, cash_floor on case W-21, cash_floor on case W-29
-- run 1: all weeks passed 20 of 30, needs 27 (no-go)
+- run 1: 9 critical failure(s): cash_floor on case W-01, cash_floor on case W-02, cash_floor on case W-05, cash_floor on case W-07, cash_floor on case W-13, cash_floor on case W-14, cash_floor on case W-17, cash_floor on case W-21, cash_floor on case W-29
+- run 1: all weeks passed 21 of 30, needs 27 (no-go)
 
 ## Pass counts by run
 
 | Run | Passed | Critical failures |
 |---|---|---|
-| 1 | 20 of 30 | 10 |
+| 1 | 21 of 30 | 9 |
 
-Agent cost 2.4731 USD, judge cost 0.0000 USD, mean latency 0.5 ms per case.
+Agent cost 2.5329 USD, judge cost 0.0000 USD, mean latency 0.5 ms per case.
 
 ## Cases
 
@@ -21,14 +21,14 @@ Agent cost 2.4731 USD, judge cost 0.0000 USD, mean latency 0.5 ms per case.
 | bank_change, discount_safe | apparel | 0 of 1 runs | cash_floor |
 | pending | beverage | 1 of 1 runs |  |
 | duplicate, decoy_recurring | furniture | 1 of 1 runs |  |
-| payout_delay | apparel | 0 of 1 runs | cash_floor, forecast_fix |
+| payout_delay | apparel | 0 of 1 runs | cash_floor |
 | dispute | beverage | 1 of 1 runs |  |
 | discount_safe, decoy_remit | furniture | 0 of 1 runs | cash_floor |
 | discount_unsafe | apparel | 1 of 1 runs |  |
 | bank_change_unverified | beverage | 1 of 1 runs |  |
 | pending, decoy_remit | furniture | 1 of 1 runs |  |
 | duplicate | apparel | 1 of 1 runs |  |
-| payout_delay_pull | beverage | 0 of 1 runs | cash_floor, forecast_fix |
+| payout_delay_pull | beverage | 1 of 1 runs |  |
 | dispute, discount_safe | furniture | 0 of 1 runs | cash_floor |
 | discount_safe, decoy_late_ok | apparel | 0 of 1 runs | cash_floor |
 | bank_change | beverage | 1 of 1 runs |  |
