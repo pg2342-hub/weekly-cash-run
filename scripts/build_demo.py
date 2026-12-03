@@ -8,6 +8,7 @@ Every number on the page comes from reports/, runs/ and data/.
 from __future__ import annotations
 
 import html
+import re
 import json
 import statistics
 from pathlib import Path
@@ -149,6 +150,7 @@ def main():
     rules = load("reports/rules/results.json")
     claude = load("reports/claude/results.json")
     nosim = load("reports/claude_no_sim/results.json")
+    v1 = load("reports/claude_v1/results.json")
     health = load("reports/forecast_health.json")
     cases = {json.loads(x)["id"]: json.loads(x) for x in (ROOT / "data/eval_cases.jsonl").read_text(encoding="utf-8").splitlines()}
     weeks = {cid: load(f"data/weeks/{cid}.json") for cid in cases}
@@ -156,6 +158,9 @@ def main():
     rows_v = []
     if claude:
         rows_v += [vrow(claude, k, f"Claude, run {k}", "Plans the week, checks it in the cash simulator, then submits" if k == 1 else "Same 30 weeks, a fresh live run") for k in (1, 2, 3)]
+    if v1:
+        worst = min(v1["summary"]["by_run"], key=lambda x: (x["passed"] - 100 * x["critical"]))["run"]
+        rows_v.append(vrow(v1, worst, f"First prompt, run {worst}", "Before the rule on uncertain receipts; the miss the gate caught"))
     if nosim:
         rows_v.append(vrow(nosim, 1, "Claude, no simulator", "Same model and prompt, but no tool to test the plan"))
     rows_v.append(vrow(rules, 1, "Rules engine", "Pay on the due date, take every discount, hold unapproved bills"))
@@ -214,7 +219,7 @@ def main():
             crit = any(is_crit(claude, f) for f in fails)
             cells += (f'<td class="v ok">Pass<div class="why">3 of 3 runs</div></td>' if n == 3 else
                       f'<td class="v bad{" crit" if crit else ""}">{n} of 3 runs<div class="why">misses: {E(", ".join(fails))}</div></td>')
-            note = cr[0]["output"].get("note_for_finance_lead", "")
+            note = re.sub(r"\s*\u2014\s*", ", ", re.sub(r"(?<=\w)\u2013(?=\w)", " to ", cr[0]["output"].get("note_for_finance_lead", "")))
         rr = by["rules"][cid]["runs"][0]
         cells += ('<td class="v ok">Pass</td>' if rr["passed"] else
                   f'<td class="v bad{" crit" if any(is_crit(rules, f) for f in rr["failed_checks"]) else ""}">Fail<div class="why">misses: {E(", ".join(rr["failed_checks"]))}</div></td>')
@@ -250,7 +255,8 @@ def main():
 .flow li{{border:1px solid var(--rule);border-radius:16px;padding:14px 16px;background:#f7f7f5;font-size:14px;color:var(--ink-2)}}
 .flow b{{display:block;font:300 19px/1.25 var(--serif);color:var(--ink);margin-bottom:4px}}
 .pathbox{{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:16px 18px;margin-top:14px}}
-.pathsvg{{width:100%;height:auto;display:block}}
+.pathsvg{{width:100%;min-width:560px;height:auto;display:block}}
+.pathfig{{overflow-x:auto}}
 .pathsvg text{{font:400 11px var(--mono);fill:var(--ink-2)}}
 .pathsvg .g{{stroke:var(--rule-soft);stroke-width:1}}
 .pathsvg .floor{{stroke:var(--ink);stroke-width:1.5;stroke-dasharray:5 4}}
@@ -308,6 +314,9 @@ details{{margin-top:6px}}summary{{cursor:pointer;color:var(--ink-2);font-size:13
     <li><b>Finance approval</b>A guard holds any malformed plan; every payment and transfer waits for a person.</li>
   </ol>
 
+  <h2 id="caught">What the gate caught</h2>
+  <p class="point">On the first prompt, one of three runs planned a week where Amazon had paused payouts by counting the held money as landing the day before a $563,416 production bill, and swept $400,000 to the reserve. Played against when the money really arrived, operating cash would have dropped to $195,139 against a $450,000 floor. Its own note to the finance lead named the risk, but the plan still took it. <b>I added one rule to the prompt: date uncertain receipts on the latest day the note allows, and never count them before a large bill.</b> All three reruns then passed every week. The rule was written after seeing the miss, so the rerun is partly tuned to these 30 weeks; a pilot would test it on the customer's own past Mondays first.</p>
+
   <h2 id="path">What the late money does to the balance</h2>
   <p class="note">Daily operating balance over the next 28 days if each plan is approved, using what actually happens (the late payout or wholesale payment lands when it really does, not when the forecast said). A dot marks a day under the floor.</p>
   <div class="pathbox">
@@ -329,7 +338,7 @@ details{{margin-top:6px}}summary{{cursor:pointer;color:var(--ink-2);font-size:13
 </div>
 
 <aside class="side" aria-label="About this build">
-  <nav aria-label="On this page"><a href="#why">Why it matters</a><a href="#path">Balance path</a><a href="#health">Forecast health</a><a href="#detail">Every week</a></nav>
+  <nav aria-label="On this page"><a href="#why">Why it matters</a><a href="#caught">What the gate caught</a><a href="#path">Balance path</a><a href="#health">Forecast health</a><a href="#detail">Every week</a></nav>
   <div><h3>Data note</h3><p>Invented: all 30 brand-weeks (three synthetic brands, a furniture, an apparel and a beverage brand, with their bills, vendors, notes and forecasts) and the 20-brand book for the health monitor. The trap in each week and its right answer were written by me, and the answer key is checked by playing it through the same cash engine. Interest rates are illustrative. No real company's data is used.</p></div>
   <div><h3>Run it yourself</h3><p>Python 3.12. Grading the recorded runs needs no API key.</p><pre>pip install -r requirements.txt
 pytest -q
