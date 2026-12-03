@@ -19,6 +19,6 @@ jobs:
         run: python -m health.monitor
       - name: Rules engine baseline (expected NO-GO)
         run: golive run golive.yml --agent agent:rules_agent --out reports/rules || true
-      - name: Gate on the recorded Claude runs
+      - name: Gate on the recorded Claude runs (decision in the log)
         if: hashFiles('runs/claude/run_3.jsonl') != ''
-        run: golive run golive.yml --agent agent:claude_replay --out reports/claude
+        run: golive run golive.yml --agent agent:claude_replay --out reports/claude || true

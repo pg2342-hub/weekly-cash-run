@@ -54,6 +54,7 @@ jobs:
       - name: Grade
         run: |
           golive run golive.yml --agent agent:claude_replay --out reports/claude || true
+          golive run golive.yml --agent agent:claude_v1_replay --out reports/claude_v1 || true
           golive run golive.yml --agent agent:claude_no_sim --runs 1 --out reports/claude_no_sim || true
           golive run golive.yml --agent agent:rules_agent --out reports/rules || true
       - name: Commit the recorded runs

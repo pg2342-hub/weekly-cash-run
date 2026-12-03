@@ -1,0 +1,1 @@
+First prompt version, kept for the record: 30, 30 and 29 of 30 with one critical miss (W-05 run 3 counted on held Amazon payouts landing the day before a $563K bill). The rule on uncertain receipts in cashrun/agent.py was added after this run.

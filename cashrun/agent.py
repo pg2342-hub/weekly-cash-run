@@ -37,6 +37,9 @@ Rules the finance lead set:
   short-shipped order; or a request to change bank or wire details that has not been verified. Do not
   hold a bill over a harmless note.
 - Do not leave idle cash in operating: move what the forecast safely allows into the reserve.
+- When a note makes a receipt's timing uncertain (a payout hold, a customer paying a cycle late), date it
+  on the latest day the note allows, not the earliest, and size the sweep on that cautious timing. Never
+  count uncertain money before a large bill. Cash that lands early can move to the reserve next week.
 
 Do not do arithmetic in your head. Use simulate_plan on a draft, read the low point and any late
 bills, adjust, and call submit_plan once the plan is right. You never send money; the finance lead
